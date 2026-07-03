@@ -1,0 +1,70 @@
+REGEX LANGUAGE TEST REPORT
+============================================================
+
+
+🧾 Description: Matches dollar amounts with ONLY integers (e.g., $10, $999)
+
+============================================================
+Regex: \$[0-9]+
+============================================================
+$10                       -> MATCH
+$999                      -> MATCH
+$0                        -> MATCH
+$10.99                    -> MATCH
+$abc                      -> NO MATCH
+80                        -> NO MATCH
+
+🧾 Description: Matches dollar amounts with exactly 2 decimal places
+
+============================================================
+Regex: \$[0-9]+\.[0-9][0-9]
+============================================================
+$10.00                    -> MATCH
+$99.95                    -> MATCH
+$5                        -> NO MATCH
+$10.9                     -> NO MATCH
+$100.999                  -> MATCH
+
+🧾 Description: Matches dollar amounts (integer or 2-decimal) with proper boundaries
+
+============================================================
+Regex: (ˆ|\W)\$[0-9]+(\.[0-9][0-9])?\b
+============================================================
+$10                       -> NO MATCH
+$10.99                    -> NO MATCH
+price $5                  -> MATCH
+abc$10                    -> NO MATCH
+$10.9                     -> NO MATCH
+
+🧾 Description: Matches dollar amounts from $0 to $999 with optional cents
+
+============================================================
+Regex: (ˆ|\W)\$[0-9]{0,3}(\.[0-9][0-9])?\b
+============================================================
+$0                        -> NO MATCH
+$5                        -> NO MATCH
+$999.99                   -> NO MATCH
+$1000                     -> NO MATCH
+$12.5                     -> NO MATCH
+
+🧾 Description: Matches frequency values using digits 6–9 followed by GHz/Gigahertz
+
+============================================================
+Regex: \b[6-9]+ *(GHz|[Gg]igahertz)\b
+============================================================
+6 GHz                     -> MATCH
+9 Gigahertz               -> MATCH
+66 GHz                    -> MATCH
+5 GHz                     -> NO MATCH
+10 GHz                    -> NO MATCH
+
+🧾 Description: Matches storage sizes like GB or Gigabytes (integer or decimal)
+
+============================================================
+Regex: \b[0-9]+(\.[0-9]+)? *(GB|[Gg]igabytes?)
+============================================================
+8 GB                      -> MATCH
+16.5 GB                   -> MATCH
+1 Gigabyte                -> MATCH
+2.75 gigabytes            -> MATCH
+GB                        -> NO MATCH
