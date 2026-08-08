@@ -12,6 +12,7 @@ build/
 develop-eggs/
 dist/
 downloads/
+Python_IMS/
 eggs/
 .eggs/
 lib/
@@ -61,6 +62,6 @@ htmlcov/
 # mypy
 .mypy_cache/
 .dmypy.json
-
+*.zip
 # Jupyter
 .ipynb_checkpoints/
