@@ -1,0 +1,506 @@
+employee_id,age,experience_years,daily_work_hours,tasks_completed,typing_speed_wpm,computer_usage_hours,break_minutes,attendance_percentage,overtime_hours,internet_usage_hours,training_hours,job_satisfaction,department,job_role,education_level,employment_type,shift,workload_level,productivity_level
+EMP0174,21.0,0.0,,21.0,44.0,,75.0,85.4,1.2,1.5,7.6,1.0,Finance,IT Support,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0275,,1.0,8.8,33.0,68.0,8.2,22.0,92.9,3.2,0.9,7.2,3.0,Customer Support,Data Entry Operator,Bachelor's,Part-Time,Morning,Low,Low
+EMP0491,32.0,3.0,,25.0,26.0,5.5,48.0,90.4,2.0,1.8,12.8,1.0,IT,Customer Support Representative,Bachelor's,Full-Time,Morning,Low,Low
+EMP0073,43.0,15.0,7.8,39.0,55.0,6.0,79.0,96.0,4.0,1.5,4.8,5.0,Customer Support,Data Entry Operator,Bachelor's,Full-Time,Evening,Medium,High
+EMP0306,56.0,28.0,8.5,46.0,50.0,7.8,53.0,96.9,2.7,2.5,0.0,5.0,HR,Data Entry Operator,Intermediate,Full-Time,Evening,Medium,High
+EMP0077,48.0,28.0,9.1,43.0,30.0,8.1,63.0,82.6,1.7,2.7,6.3,3.0,Customer Support,Data Entry Operator,Bachelor's,Full-Time,Night,High,Low
+EMP0477,56.0,34.0,5.5,50.0,50.0,4.8,54.0,91.4,1.0,1.0,1.0,2.0,Administration,Customer Support Representative,Bachelor's,Full-Time,Night,Medium,High
+EMP0141,41.0,12.0,8.6,47.0,48.0,,,95.8,2.5,1.8,21.8,1.0,Finance,Computer Operator,Intermediate,Full-Time,Morning,High,High
+EMP0471,48.0,25.0,8.1,40.0,34.0,7.9,163.0,98.3,0.8,0.3,3.8,1.0,Data Entry,Administrative Assistant,Intermediate,Contract,Evening,Medium,Low
+EMP0500,41.0,14.0,8.9,42.0,47.0,7.8,50.0,100.0,0.8,2.7,3.5,5.0,Administration,Computer Operator,Diploma,Full-Time,Morning,Medium,Medium
+EMP0219,52.0,32.0,8.0,51.0,49.0,7.9,65.0,91.2,24.9,1.5,23.1,4.0,Finance,Customer Support Representative,,Contract,Evening,Medium,High
+EMP0010,30.0,1.0,7.8,30.0,42.0,7.5,62.0,90.8,5.5,1.1,8.6,2.0,Administration,Office Assistant,Bachelor's,Full-Time,Evening,Low,Low
+EMP0481,54.0,25.0,7.7,43.0,39.0,7.0,54.0,90.3,1.0,2.0,15.9,4.0,Finance,Customer Support Representative,Master's,Contract,Morning,Low,Medium
+EMP0079,20.0,0.0,7.6,26.0,24.0,6.4,55.0,94.2,2.9,2.8,19.4,3.0,Finance,Office Assistant,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0323,51.0,26.0,8.1,44.0,44.0,6.3,15.0,100.0,0.3,2.3,15.2,1.0,Customer Support,Office Assistant,Diploma,Contract,Night,Medium,Medium
+EMP0313,51.0,31.0,6.4,52.0,61.0,5.2,61.0,89.5,1.1,2.3,20.5,2.0,Data Entry,IT Support,Intermediate,Full-Time,Evening,Medium,High
+EMP0125,45.0,23.0,8.2,40.0,53.0,6.9,60.0,93.8,6.2,1.7,13.2,5.0,IT,Data Entry Operator,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0385,31.0,10.0,9.3,23.0,37.0,8.1,33.0,85.8,1.1,2.8,19.1,2.0,Data Entry,Office Assistant,Bachelor's,Contract,Morning,Low,Low
+EMP0196,43.0,18.0,8.3,48.0,44.0,8.3,64.0,99.3,6.4,1.8,19.5,2.0,IT,Computer Operator,Master's,Contract,Night,Medium,High
+EMP0448,20.0,0.0,7.2,28.0,49.0,,53.0,88.6,2.0,2.5,2.8,,IT,Administrative Assistant,Diploma,Full-Time,Morning,Low,Low
+EMP0272,33.0,6.0,7.0,28.0,38.0,6.2,21.0,96.3,3.7,0.7,15.8,5.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0279,52.0,25.0,10.1,34.0,24.0,8.3,37.0,99.3,0.5,1.7,1.8,4.0,Administration,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0031,22.0,0.0,6.6,37.0,57.0,5.7,66.0,91.0,0.0,0.8,4.2,3.0,HR,Computer Operator,Bachelor's,Full-Time,Morning,Low,Low
+EMP0362,56.0,31.0,9.6,48.0,37.0,9.5,81.0,95.8,5.4,2.2,18.6,3.0,Administration,Administrative Assistant,Bachelor's,Full-Time,Evening,High,High
+EMP0421,29.0,8.0,7.7,34.0,43.0,7.6,42.0,87.5,6.5,0.8,28.3,,Customer Support,Computer Operator,Diploma,Full-Time,Evening,Low,Medium
+EMP0445,56.0,30.0,6.3,45.0,42.0,5.0,76.0,97.0,5.4,1.2,,4.0,HR,Computer Operator,Bachelor's,Contract,Morning,Medium,High
+EMP0080,44.0,19.0,9.6,48.0,53.0,8.0,38.0,83.2,0.4,1.9,,2.0,HR,IT Support,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0319,50.0,27.0,6.2,38.0,,4.6,35.0,99.7,2.2,1.9,18.7,3.0,Finance,Data Entry Operator,Master's,Full-Time,Morning,Medium,Medium
+EMP0211,38.0,16.0,6.9,29.0,42.0,5.3,59.0,96.7,1.3,0.6,11.7,2.0,Data Entry,Office Assistant,Master's,Full-Time,Morning,Low,Low
+EMP0497,36.0,13.0,8.2,44.0,49.0,6.7,101.0,87.0,3.7,1.8,0.0,1.0,Administration,IT Support,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0173,58.0,35.0,7.6,47.0,37.0,6.6,60.0,96.4,4.6,2.5,9.9,3.0,Administration,Computer Operator,Bachelor's,Full-Time,Morning,High,Medium
+EMP0454,31.0,6.0,8.7,30.0,50.0,7.8,60.0,89.9,6.2,1.0,12.9,5.0,HR,Administrative Assistant,Master's,Part-Time,Morning,Low,High
+EMP0375,49.0,29.0,9.1,52.0,47.0,7.2,60.0,93.5,2.8,0.1,10.6,3.0,,Computer Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0359,41.0,17.0,7.4,46.0,50.0,7.7,73.0,93.8,5.5,1.7,15.1,1.0,Customer Support,Administrative Assistant,Bachelor's,Full-Time,Morning,High,Medium
+EMP0495,60.0,35.0,7.8,49.0,30.0,6.5,165.0,93.0,3.8,0.7,0.0,4.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Evening,Medium,High
+EMP0154,20.0,0.0,8.2,32.0,50.0,8.3,58.0,87.3,4.5,0.4,7.4,3.0,HR,Administrative Assistant,Bachelor's,Full-Time,Morning,Low,Low
+EMP0003,34.0,11.0,8.8,35.0,49.0,8.2,58.0,100.0,15.7,2.0,11.0,4.0,Data Entry,Office Assistant,Diploma,Full-Time,Morning,High,Medium
+EMP0336,45.0,17.0,7.5,40.0,70.0,6.5,57.0,84.0,3.2,1.9,4.9,1.0,Customer Support,Data Entry Operator,Bachelor's,Contract,Morning,Medium,Low
+EMP0209,39.0,13.0,8.0,47.0,66.0,6.9,72.0,91.0,6.8,2.0,6.4,3.0,Customer Support,Data Entry Operator,Diploma,Full-Time,Morning,Medium,Medium
+EMP0074,45.0,25.0,6.4,45.0,40.0,5.2,29.0,87.7,0.2,2.9,10.6,2.0,HR,Computer Operator,Intermediate,Contract,Morning,Medium,Medium
+EMP0496,49.0,22.0,8.2,42.0,39.0,8.2,57.0,97.1,3.4,1.1,16.7,4.0,Customer Support,Computer Operator,Master's,Contract,Evening,Medium,High
+EMP0452,48.0,22.0,7.8,41.0,26.0,6.9,79.0,87.8,5.3,1.4,2.8,1.0,Finance,Office Assistant,Bachelor's,Full-Time,Night,Medium,Low
+EMP0205,25.0,0.0,6.8,30.0,42.0,5.7,33.0,,2.4,1.9,19.9,4.0,Data Entry,Computer Operator,Master's,Full-Time,Night,Medium,Low
+EMP0069,59.0,31.0,8.7,53.0,48.0,8.0,76.0,94.0,27.6,0.7,20.5,,IT,Office Assistant,Intermediate,Full-Time,Evening,Medium,High
+EMP0091,54.0,33.0,6.8,39.0,39.0,5.7,36.0,93.6,24.3,2.3,27.2,5.0,Customer Support,Computer Operator,Diploma,Full-Time,Morning,Medium,High
+EMP0300,47.0,27.0,6.8,50.0,55.0,5.8,56.0,87.0,6.8,1.6,12.6,2.0,Customer Support,IT Support,Bachelor's,Contract,Evening,Medium,High
+EMP0034,40.0,20.0,8.5,50.0,46.0,,63.0,86.2,4.4,1.6,17.7,3.0,IT,Data Entry Operator,Master's,Contract,Night,Medium,High
+EMP0071,35.0,15.0,7.3,38.0,63.0,6.0,,97.3,3.9,2.7,18.3,2.0,Data Entry,Data Entry Operator,Intermediate,Part-Time,Morning,Low,Medium
+EMP0470,30.0,3.0,8.1,34.0,37.0,6.9,49.0,93.6,2.3,2.1,7.0,4.0,Data Entry,Office Assistant,Bachelor's,Contract,Morning,Medium,High
+EMP0001,58.0,35.0,7.2,46.0,35.0,6.7,52.0,,1.0,1.8,0.0,3.0,Administration,Customer Support Representative,Intermediate,Full-Time,Evening,Medium,Medium
+EMP0012,55.0,31.0,7.6,54.0,38.0,6.7,26.0,95.2,1.0,2.3,3.8,3.0,Administration,IT Support,Bachelor's,Full-Time,Morning,High,High
+EMP0282,41.0,19.0,,43.0,58.0,7.8,44.0,98.3,0.3,1.1,0.0,4.0,IT,Computer Operator,Bachelor's,Full-Time,Night,Medium,High
+EMP0023,52.0,23.0,8.7,38.0,40.0,7.2,66.0,90.4,3.9,2.0,18.5,2.0,HR,Data Entry Operator,Diploma,Full-Time,Evening,Medium,High
+EMP0102,52.0,25.0,7.8,38.0,46.0,7.8,35.0,92.4,0.9,0.9,23.1,5.0,Customer Support,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0269,52.0,32.0,8.4,43.0,41.0,7.7,90.0,83.3,3.4,3.2,12.0,2.0,Finance,Administrative Assistant,Master's,Full-Time,Morning,Medium,Low
+EMP0485,51.0,24.0,8.3,41.0,33.0,6.8,35.0,88.1,2.9,2.0,25.1,,Customer Support,Office Assistant,Master's,Full-Time,Morning,Medium,High
+EMP0442,54.0,29.0,8.4,39.0,30.0,,80.0,85.4,1.7,1.4,,3.0,Administration,Computer Operator,,Full-Time,Evening,Low,Medium
+EMP0291,49.0,,9.7,44.0,27.0,8.6,74.0,94.7,0.9,0.7,8.0,,Finance,IT Support,Intermediate,Full-Time,Morning,Low,Medium
+EMP0085,27.0,3.0,7.3,42.0,67.0,6.7,62.0,87.0,1.3,1.3,11.7,1.0,IT,Administrative Assistant,Bachelor's,Full-Time,Morning,Low,Low
+EMP0246,22.0,1.0,9.3,27.0,68.0,8.1,66.0,88.8,0.2,1.7,7.6,4.0,Finance,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0064,50.0,28.0,6.6,50.0,53.0,5.3,,90.6,3.2,1.9,10.6,4.0,HR,Data Entry Operator,Diploma,Full-Time,Morning,Medium,Medium
+EMP0056,23.0,0.0,10.7,39.0,54.0,9.8,81.0,88.7,2.5,2.1,5.0,1.0,,Office Assistant,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0230,49.0,23.0,9.9,45.0,70.0,8.5,65.0,89.2,2.8,1.7,18.9,1.0,HR,Office Assistant,Intermediate,Contract,Evening,Medium,High
+EMP0019,49.0,23.0,9.3,39.0,55.0,8.2,19.0,86.2,2.0,1.0,9.3,4.0,Finance,Data Entry Operator,Diploma,Full-Time,Evening,Medium,Medium
+EMP0411,,13.0,7.5,36.0,41.0,6.0,51.0,95.1,6.1,1.0,19.7,4.0,Customer Support,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0210,55.0,26.0,8.2,45.0,34.0,7.3,38.0,83.9,3.2,1.1,2.8,1.0,Customer Support,Data Entry Operator,Intermediate,Full-Time,Morning,Medium,Low
+EMP0395,,2.0,,32.0,38.0,7.8,61.0,91.2,3.9,0.1,,3.0,Administration,IT Support,,Contract,Evening,Low,Low
+EMP0083,43.0,18.0,7.5,49.0,43.0,7.1,58.0,84.6,7.1,2.5,15.6,1.0,HR,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0040,33.0,12.0,9.7,35.0,50.0,9.1,,83.3,0.2,1.2,15.9,2.0,IT,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0456,21.0,1.0,8.2,35.0,58.0,7.4,55.0,,1.6,1.5,12.9,3.0,IT,Computer Operator,Master's,Full-Time,Morning,Low,High
+EMP0047,27.0,0.0,8.4,33.0,54.0,6.6,50.0,95.7,4.3,1.6,20.8,2.0,Customer Support,Office Assistant,Master's,Full-Time,Evening,Medium,Medium
+EMP0413,45.0,21.0,7.2,29.0,27.0,6.5,64.0,90.6,1.6,1.4,5.6,4.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Morning,Low,Low
+EMP0315,52.0,23.0,7.5,42.0,72.0,,47.0,79.3,0.5,1.8,,1.0,Administration,Data Entry Operator,Bachelor's,Full-Time,Evening,Low,Low
+EMP0355,42.0,21.0,8.9,47.0,33.0,7.4,40.0,92.7,1.8,1.6,17.6,1.0,,Data Entry Operator,Intermediate,Contract,Morning,High,Medium
+EMP0078,34.0,9.0,8.4,27.0,,7.4,55.0,91.3,2.8,2.1,8.3,1.0,Customer Support,Office Assistant,Bachelor's,Contract,Morning,Low,Low
+EMP0398,22.0,1.0,7.7,30.0,45.0,5.8,60.0,90.0,0.9,1.9,17.3,3.0,Data Entry,Office Assistant,Diploma,Part-Time,Morning,Low,Medium
+EMP0105,56.0,32.0,7.1,49.0,37.0,5.0,34.0,87.1,4.2,1.4,4.7,1.0,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0204,28.0,5.0,7.9,34.0,54.0,6.3,33.0,81.3,9.8,1.9,11.4,5.0,Data Entry,Administrative Assistant,Bachelor's,Part-Time,Morning,Medium,Low
+EMP0381,56.0,30.0,,53.0,46.0,8.0,43.0,96.9,5.4,1.2,21.5,4.0,Finance,Computer Operator,Diploma,Full-Time,Morning,Medium,High
+EMP0489,56.0,,8.0,50.0,70.0,7.8,69.0,,0.8,0.9,10.1,1.0,Administration,Customer Support Representative,Bachelor's,Full-Time,Morning,Medium,High
+EMP0070,40.0,14.0,8.8,41.0,37.0,8.1,53.0,92.1,1.2,0.8,19.1,4.0,Administration,IT Support,Bachelor's,Full-Time,Morning,Medium,High
+EMP0408,49.0,22.0,8.4,35.0,20.0,8.5,82.0,92.5,0.7,1.8,,3.0,Administration,Computer Operator,Intermediate,Full-Time,Morning,Low,Low
+EMP0256,39.0,19.0,7.0,33.0,20.0,6.3,,82.8,1.3,2.1,8.9,1.0,Administration,Administrative Assistant,Diploma,Full-Time,Evening,Low,Low
+EMP0392,20.0,0.0,8.2,27.0,48.0,6.6,52.0,88.9,0.0,2.2,3.0,1.0,Data Entry,Data Entry Operator,Bachelor's,Contract,Morning,Low,Low
+EMP0312,40.0,13.0,,39.0,64.0,6.5,52.0,92.9,3.5,1.1,23.3,2.0,Finance,Office Assistant,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0235,21.0,0.0,9.2,38.0,68.0,8.8,,91.1,2.8,2.7,0.0,5.0,,Customer Support Representative,Master's,Full-Time,Night,Medium,Medium
+EMP0474,40.0,16.0,8.3,41.0,48.0,7.9,58.0,82.6,0.1,0.5,17.6,4.0,Customer Support,Computer Operator,Master's,Part-Time,Evening,Low,High
+EMP0324,41.0,17.0,7.6,44.0,41.0,6.7,55.0,92.3,1.7,0.7,11.9,1.0,Administration,Computer Operator,Master's,Full-Time,Morning,Medium,Medium
+EMP0094,58.0,35.0,9.2,44.0,40.0,7.2,54.0,91.1,12.0,1.5,18.3,4.0,,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0138,32.0,11.0,7.6,44.0,42.0,6.7,59.0,88.0,0.9,1.6,0.0,1.0,Customer Support,Computer Operator,Intermediate,Contract,Morning,Medium,Medium
+EMP0177,36.0,10.0,8.8,32.0,50.0,8.5,63.0,94.6,1.2,1.2,13.8,2.0,Administration,Data Entry Operator,Intermediate,Full-Time,Evening,Low,Low
+EMP0337,54.0,28.0,5.7,46.0,37.0,4.9,71.0,87.7,0.5,2.3,,3.0,Customer Support,Computer Operator,Diploma,Full-Time,Morning,Low,Medium
+EMP0132,56.0,32.0,7.6,47.0,53.0,6.3,36.0,82.4,0.0,2.1,,4.0,Data Entry,Computer Operator,Diploma,Contract,Morning,Medium,High
+EMP0375,49.0,29.0,9.1,52.0,47.0,7.2,60.0,93.5,2.8,0.1,10.6,3.0,,Computer Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0365,24.0,1.0,8.8,31.0,51.0,7.5,59.0,89.5,1.8,0.7,22.6,1.0,Customer Support,Office Assistant,Bachelor's,Part-Time,Morning,Low,Low
+EMP0133,42.0,,8.1,47.0,54.0,6.9,58.0,97.9,2.4,1.7,9.7,5.0,Finance,Office Assistant,Bachelor's,Full-Time,Morning,Medium,High
+EMP0332,52.0,26.0,8.1,52.0,52.0,7.9,39.0,97.7,0.4,1.2,4.5,4.0,Administration,Computer Operator,Intermediate,Part-Time,Morning,Medium,High
+EMP0412,45.0,21.0,6.3,49.0,49.0,4.5,64.0,93.5,9.2,2.6,8.3,3.0,Administration,Data Entry Operator,Bachelor's,Full-Time,Morning,High,Medium
+EMP0156,,7.0,7.9,33.0,45.0,6.7,41.0,90.5,2.7,0.7,1.2,3.0,Finance,Computer Operator,Bachelor's,Full-Time,Morning,Low,Medium
+EMP0350,34.0,14.0,7.5,33.0,43.0,5.8,58.0,100.0,5.9,1.0,17.3,5.0,Administration,Computer Operator,Bachelor's,Full-Time,Evening,Medium,High
+EMP0087,30.0,8.0,8.8,32.0,36.0,7.6,51.0,91.6,1.3,1.1,16.5,1.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Night,Low,Low
+EMP0076,60.0,33.0,6.3,57.0,57.0,,85.0,97.6,2.1,1.1,21.1,4.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Evening,Medium,High
+EMP0443,52.0,27.0,8.8,49.0,50.0,7.9,52.0,87.4,1.0,2.9,13.2,,Administration,Data Entry Operator,Bachelor's,Full-Time,Night,Medium,High
+EMP0016,41.0,17.0,8.3,41.0,51.0,7.6,56.0,93.3,16.7,1.7,16.0,3.0,IT,Office Assistant,Bachelor's,Full-Time,Evening,High,Medium
+EMP0326,21.0,1.0,9.2,19.0,33.0,8.9,47.0,89.0,2.2,2.4,12.2,5.0,Customer Support,IT Support,Intermediate,Contract,Morning,Low,Low
+EMP0389,,23.0,8.0,50.0,52.0,7.2,29.0,92.5,5.8,1.4,8.9,4.0,Customer Support,Computer Operator,,Full-Time,Morning,Medium,High
+EMP0020,57.0,29.0,11.0,49.0,42.0,,43.0,83.4,3.3,1.5,6.3,1.0,Data Entry,IT Support,Master's,Full-Time,Evening,Medium,Medium
+EMP0325,42.0,14.0,9.9,34.0,46.0,9.0,47.0,85.6,1.3,0.8,11.4,4.0,IT,Customer Support Representative,Bachelor's,Full-Time,Morning,Low,Medium
+EMP0335,48.0,22.0,10.1,49.0,47.0,9.2,30.0,89.5,0.6,0.1,24.7,2.0,Administration,Data Entry Operator,Intermediate,Full-Time,Evening,Medium,High
+EMP0057,,26.0,,38.0,35.0,8.4,67.0,,0.1,1.1,17.2,3.0,Data Entry,Office Assistant,Bachelor's,Full-Time,Evening,Medium,Low
+EMP0339,43.0,21.0,9.5,47.0,45.0,8.3,68.0,86.0,2.2,2.3,8.9,1.0,Customer Support,Computer Operator,Master's,Full-Time,Night,Medium,High
+EMP0409,24.0,0.0,8.4,21.0,50.0,7.7,66.0,90.9,2.8,2.1,18.5,3.0,Administration,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0334,58.0,31.0,8.7,50.0,57.0,7.6,73.0,89.7,1.8,2.4,5.7,5.0,Customer Support,Customer Support Representative,Intermediate,Full-Time,Morning,Low,High
+EMP0182,56.0,31.0,9.5,50.0,47.0,8.4,45.0,100.0,1.8,2.5,15.0,4.0,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0228,42.0,14.0,8.3,37.0,,7.4,57.0,96.9,3.3,2.4,15.7,5.0,Administration,IT Support,Bachelor's,Full-Time,Night,Low,High
+EMP0427,38.0,13.0,7.5,35.0,27.0,6.6,60.0,90.4,4.4,1.3,3.4,4.0,Customer Support,Office Assistant,Diploma,Contract,Night,Medium,Low
+EMP0181,42.0,,7.6,40.0,60.0,7.2,74.0,100.0,1.8,2.9,8.3,,,Administrative Assistant,Bachelor's,Full-Time,Evening,Low,High
+EMP0026,44.0,15.0,6.8,32.0,32.0,6.1,78.0,91.3,3.5,1.1,11.4,1.0,Customer Support,Data Entry Operator,Master's,Full-Time,Morning,Low,Low
+EMP0330,,11.0,9.8,41.0,56.0,8.8,33.0,88.9,1.1,1.0,11.9,3.0,Administration,Data Entry Operator,Master's,Full-Time,Morning,Medium,High
+EMP0239,56.0,34.0,8.1,50.0,51.0,6.9,57.0,100.0,4.1,1.3,5.8,2.0,Finance,Administrative Assistant,Bachelor's,Full-Time,Morning,Low,High
+EMP0245,35.0,11.0,8.0,47.0,54.0,7.0,36.0,92.7,0.6,2.5,4.9,3.0,HR,Customer Support Representative,Diploma,Full-Time,Evening,Medium,Medium
+EMP0251,30.0,10.0,5.8,30.0,34.0,4.1,80.0,96.6,0.7,0.3,5.8,2.0,Administration,Computer Operator,Diploma,Full-Time,Evening,Low,Low
+EMP0418,49.0,21.0,8.2,47.0,55.0,6.4,68.0,95.9,0.8,1.8,11.5,3.0,Data Entry,Office Assistant,,Full-Time,Evening,Medium,High
+EMP0118,45.0,,9.2,33.0,52.0,8.8,61.0,100.0,1.0,1.2,0.0,3.0,IT,IT Support,Diploma,Full-Time,Morning,Low,High
+EMP0043,21.0,0.0,9.1,25.0,42.0,8.2,88.0,98.7,4.2,0.8,0.0,,HR,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0322,43.0,16.0,6.9,48.0,75.0,6.0,39.0,93.2,0.2,2.1,11.2,5.0,Administration,Data Entry Operator,Bachelor's,Contract,Morning,Low,High
+EMP0347,33.0,10.0,7.9,44.0,42.0,7.3,74.0,91.7,5.1,2.0,20.8,5.0,HR,Administrative Assistant,,Full-Time,Night,Medium,High
+EMP0183,51.0,29.0,7.9,56.0,60.0,6.8,47.0,84.0,6.8,1.0,10.4,2.0,,Data Entry Operator,Bachelor's,Full-Time,Evening,High,Low
+EMP0156,,7.0,7.9,33.0,45.0,6.7,41.0,90.5,2.7,0.7,1.2,3.0,Finance,Computer Operator,Bachelor's,Full-Time,Morning,Low,Medium
+EMP0281,41.0,15.0,7.8,34.0,34.0,7.2,30.0,93.3,2.2,1.4,24.0,,Data Entry,IT Support,,Part-Time,Morning,Low,Low
+EMP0127,51.0,23.0,8.1,41.0,55.0,6.5,171.0,96.8,5.8,1.0,,5.0,,IT Support,Bachelor's,Part-Time,Night,High,High
+EMP0449,52.0,29.0,9.7,50.0,60.0,9.0,86.0,93.8,0.1,2.1,6.8,4.0,Customer Support,Office Assistant,Diploma,Contract,Morning,Medium,High
+EMP0032,56.0,27.0,10.2,43.0,28.0,9.1,41.0,96.6,3.6,1.3,11.9,4.0,Administration,Computer Operator,Intermediate,Part-Time,Night,Medium,High
+EMP0114,33.0,5.0,10.4,39.0,41.0,9.3,53.0,93.0,3.0,1.9,20.7,1.0,IT,Customer Support Representative,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0149,30.0,10.0,8.2,38.0,65.0,7.4,73.0,100.0,0.5,1.2,18.3,1.0,IT,Customer Support Representative,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0430,24.0,4.0,8.9,34.0,55.0,8.5,84.0,97.9,2.4,2.1,23.2,4.0,IT,Computer Operator,Diploma,Full-Time,Evening,Low,Medium
+EMP0401,35.0,7.0,8.2,34.0,37.0,7.3,64.0,,9.5,1.8,13.9,4.0,HR,Administrative Assistant,Bachelor's,Full-Time,Morning,Medium,High
+EMP0058,37.0,12.0,8.8,39.0,32.0,8.1,46.0,94.7,2.9,7.4,16.6,5.0,Finance,Administrative Assistant,Diploma,Full-Time,Evening,Low,Medium
+EMP0195,57.0,31.0,8.2,44.0,27.0,7.3,44.0,84.2,0.3,3.2,13.1,2.0,,Office Assistant,Diploma,Full-Time,Morning,Medium,Medium
+EMP0025,41.0,,9.7,37.0,68.0,8.2,33.0,90.6,20.3,1.7,11.8,1.0,Finance,Data Entry Operator,Intermediate,Full-Time,Evening,Medium,Low
+EMP0018,43.0,19.0,10.0,34.0,36.0,10.4,71.0,99.0,1.1,2.1,,5.0,HR,Computer Operator,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0298,54.0,25.0,8.8,44.0,51.0,8.8,24.0,,2.9,2.7,18.7,2.0,Administration,Administrative Assistant,Diploma,Full-Time,Evening,Medium,Medium
+EMP0067,33.0,10.0,8.4,34.0,45.0,7.1,50.0,82.3,5.2,1.5,5.5,2.0,Data Entry,Administrative Assistant,Bachelor's,Contract,Morning,Low,Low
+EMP0212,45.0,25.0,9.1,38.0,34.0,7.7,45.0,93.1,10.2,1.5,3.2,1.0,Data Entry,IT Support,Intermediate,Full-Time,Morning,High,Low
+EMP0404,48.0,26.0,9.7,43.0,52.0,9.0,74.0,100.0,5.9,0.9,11.9,4.0,Customer Support,Customer Support Representative,Intermediate,Full-Time,Morning,Medium,High
+EMP0095,60.0,35.0,6.9,47.0,54.0,5.8,78.0,93.0,0.4,1.3,13.7,1.0,Customer Support,Data Entry Operator,Diploma,Full-Time,Evening,Medium,Medium
+EMP0155,46.0,22.0,8.2,42.0,44.0,7.0,53.0,85.3,0.1,0.7,15.9,2.0,Customer Support,Administrative Assistant,Bachelor's,Full-Time,Evening,Low,High
+EMP0441,31.0,9.0,7.8,25.0,22.0,6.8,70.0,84.0,5.6,1.1,1.6,1.0,IT,Office Assistant,Bachelor's,Part-Time,Morning,Low,Low
+EMP0024,31.0,2.0,7.0,25.0,43.0,5.4,39.0,93.6,0.7,0.7,11.6,2.0,Administration,Office Assistant,Diploma,Full-Time,Morning,Low,Low
+EMP0226,47.0,26.0,8.4,28.0,20.0,7.4,38.0,94.8,0.9,1.9,6.1,1.0,Data Entry,Office Assistant,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0433,43.0,23.0,9.6,46.0,41.0,8.9,61.0,98.6,1.2,1.2,23.1,3.0,Data Entry,IT Support,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0447,22.0,0.0,7.2,27.0,57.0,6.1,70.0,93.5,1.8,1.0,16.5,,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Morning,Low,Low
+EMP0006,58.0,30.0,9.6,49.0,,8.4,85.0,96.9,1.8,2.4,10.5,1.0,Administration,Customer Support Representative,Master's,Full-Time,Night,Medium,Medium
+EMP0117,24.0,4.0,7.9,31.0,47.0,6.6,55.0,79.1,7.4,2.2,10.2,5.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0046,26.0,4.0,8.7,33.0,75.0,8.1,,84.7,2.2,1.4,12.7,4.0,HR,Administrative Assistant,Diploma,Full-Time,Morning,Low,Medium
+EMP0017,21.0,0.0,6.2,28.0,43.0,5.3,31.0,96.0,0.6,0.2,5.7,3.0,IT,Computer Operator,Master's,Contract,Night,Low,Low
+EMP0468,,1.0,7.0,21.0,30.0,5.6,67.0,95.4,0.9,1.7,2.5,1.0,Finance,IT Support,Bachelor's,Part-Time,Morning,Low,Low
+EMP0362,56.0,31.0,9.6,48.0,37.0,9.5,81.0,95.8,5.4,2.2,18.6,3.0,Administration,Administrative Assistant,Bachelor's,Full-Time,Evening,High,High
+EMP0004,27.0,0.0,9.6,29.0,34.0,8.9,44.0,91.4,2.0,1.4,5.2,1.0,Finance,Office Assistant,Bachelor's,Full-Time,Evening,Medium,Low
+EMP0295,24.0,4.0,8.8,32.0,54.0,7.6,,92.1,4.5,2.0,0.8,4.0,Administration,Office Assistant,Intermediate,Full-Time,Evening,Medium,Medium
+EMP0186,38.0,13.0,7.2,39.0,51.0,5.6,79.0,95.2,0.5,1.6,5.4,2.0,Finance,IT Support,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0061,29.0,0.0,,19.0,48.0,6.2,58.0,92.0,2.1,1.3,18.6,5.0,IT,Data Entry Operator,Bachelor's,Part-Time,Morning,Low,Low
+EMP0111,20.0,0.0,9.5,27.0,20.0,8.4,60.0,79.9,1.9,1.2,7.2,4.0,Finance,Office Assistant,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0321,59.0,35.0,6.6,55.0,40.0,5.7,68.0,87.6,1.2,0.4,15.7,2.0,Finance,Data Entry Operator,Intermediate,Full-Time,Morning,Medium,High
+EMP0266,35.0,12.0,8.1,30.0,48.0,7.6,55.0,84.3,0.5,2.8,22.5,3.0,HR,Administrative Assistant,Bachelor's,Full-Time,Evening,Low,Low
+EMP0030,34.0,13.0,7.2,29.0,40.0,6.5,15.0,81.5,1.2,1.2,11.4,5.0,Customer Support,Computer Operator,Intermediate,Full-Time,Morning,Low,Medium
+EMP0263,37.0,10.0,8.7,27.0,35.0,6.9,67.0,100.0,2.4,1.1,6.3,1.0,Finance,Computer Operator,Intermediate,Full-Time,Evening,Low,Low
+EMP0478,28.0,6.0,7.3,31.0,54.0,5.7,82.0,96.9,1.5,0.5,10.1,1.0,Administration,Administrative Assistant,Master's,Full-Time,Morning,Low,Medium
+EMP0027,46.0,22.0,,35.0,,6.0,58.0,87.0,0.5,2.6,23.5,5.0,Customer Support,IT Support,Bachelor's,Contract,Morning,Medium,Low
+EMP0008,42.0,19.0,7.9,42.0,29.0,7.0,37.0,95.6,1.1,0.8,18.1,4.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Morning,Low,High
+EMP0458,42.0,16.0,7.7,25.0,47.0,7.2,42.0,90.4,9.8,0.9,19.9,1.0,IT,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0109,46.0,17.0,7.7,50.0,58.0,7.0,64.0,96.5,0.9,5.5,3.0,4.0,IT,Data Entry Operator,,Full-Time,Morning,Medium,High
+EMP0038,23.0,0.0,6.1,45.0,,4.8,58.0,90.7,0.3,0.7,7.6,3.0,IT,Data Entry Operator,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0158,22.0,0.0,8.7,30.0,45.0,7.8,57.0,85.1,5.2,1.3,6.5,3.0,Finance,Customer Support Representative,Intermediate,Full-Time,Night,Low,Medium
+EMP0472,55.0,28.0,6.3,37.0,45.0,4.9,39.0,91.0,2.6,1.6,11.9,4.0,Data Entry,Data Entry Operator,Diploma,Full-Time,Night,Low,Medium
+EMP0119,33.0,13.0,8.0,36.0,,6.7,24.0,95.8,2.0,2.1,0.0,5.0,Customer Support,Computer Operator,Intermediate,Full-Time,Evening,Low,Medium
+EMP0115,,0.0,7.7,32.0,,7.1,43.0,100.0,6.2,1.4,20.5,3.0,Data Entry,Computer Operator,Diploma,Contract,Morning,Low,Medium
+EMP0176,56.0,29.0,6.6,46.0,30.0,5.8,48.0,98.1,1.6,0.3,12.7,4.0,HR,Customer Support Representative,Bachelor's,Full-Time,Morning,Low,High
+EMP0193,30.0,9.0,6.5,36.0,43.0,5.5,49.0,,3.2,0.7,6.3,4.0,Customer Support,Data Entry Operator,,Full-Time,Evening,Medium,Low
+EMP0273,40.0,15.0,8.2,32.0,36.0,7.1,40.0,90.2,0.8,0.6,11.8,1.0,HR,Computer Operator,Intermediate,Full-Time,Evening,Low,Low
+EMP0145,47.0,27.0,8.2,45.0,35.0,6.6,67.0,89.1,4.3,1.2,0.0,1.0,Data Entry,Computer Operator,Diploma,Part-Time,Morning,Medium,Low
+EMP0490,31.0,2.0,9.7,26.0,42.0,8.0,33.0,91.6,8.1,2.6,10.7,5.0,Customer Support,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0383,42.0,21.0,8.5,40.0,52.0,7.4,26.0,93.9,1.0,0.5,17.3,1.0,Finance,Office Assistant,Intermediate,Full-Time,Morning,Medium,Low
+EMP0356,41.0,14.0,7.9,42.0,38.0,5.5,56.0,99.0,4.2,2.6,15.7,1.0,Data Entry,Data Entry Operator,,Full-Time,Morning,Medium,Medium
+EMP0278,36.0,7.0,8.7,42.0,55.0,7.7,87.0,98.8,3.9,1.7,11.7,2.0,,Data Entry Operator,Master's,Full-Time,Morning,Medium,Medium
+EMP0221,58.0,31.0,10.3,56.0,61.0,9.8,63.0,91.9,2.0,0.1,1.9,1.0,Administration,Data Entry Operator,,Contract,Morning,Medium,High
+EMP0450,59.0,35.0,8.1,45.0,30.0,7.6,17.0,86.3,0.7,0.6,14.9,3.0,Customer Support,IT Support,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0142,47.0,19.0,8.3,43.0,47.0,7.1,65.0,92.4,1.3,2.3,9.2,3.0,Administration,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0369,51.0,31.0,6.9,46.0,40.0,5.8,,95.9,1.0,2.5,4.0,4.0,IT,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0068,42.0,15.0,8.0,29.0,47.0,6.1,53.0,95.5,2.6,2.1,16.8,5.0,Administration,Data Entry Operator,Bachelor's,Part-Time,Morning,Medium,Medium
+EMP0361,34.0,5.0,7.8,35.0,42.0,6.3,38.0,95.8,0.6,1.0,15.7,1.0,,Customer Support Representative,Bachelor's,Contract,Evening,Low,High
+EMP0169,51.0,31.0,8.8,48.0,40.0,7.9,48.0,88.8,0.9,3.1,13.4,2.0,HR,Customer Support Representative,Master's,Contract,Morning,Medium,Medium
+EMP0499,44.0,20.0,,38.0,45.0,7.5,57.0,95.4,1.4,1.1,,1.0,Customer Support,Administrative Assistant,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0379,47.0,18.0,6.9,42.0,34.0,5.9,76.0,86.2,6.1,1.1,,1.0,IT,Computer Operator,Diploma,Part-Time,Evening,Medium,Medium
+EMP0366,58.0,35.0,8.5,55.0,54.0,7.1,33.0,98.1,3.4,1.4,19.9,5.0,Administration,Office Assistant,Bachelor's,Full-Time,Morning,High,High
+EMP0194,36.0,14.0,6.9,31.0,,5.4,59.0,98.8,0.2,1.3,0.0,4.0,Administration,Computer Operator,Intermediate,Full-Time,Night,Low,Medium
+EMP0250,43.0,18.0,10.1,34.0,,9.8,28.0,94.3,7.7,3.0,8.4,2.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Morning,High,Low
+EMP0110,,27.0,9.1,47.0,43.0,8.3,56.0,99.6,0.8,1.0,3.9,3.0,Customer Support,Administrative Assistant,Bachelor's,Full-Time,Morning,Medium,High
+EMP0434,35.0,9.0,8.5,36.0,39.0,7.1,64.0,86.8,3.8,1.8,14.3,4.0,IT,Administrative Assistant,,Full-Time,Morning,Medium,Medium
+EMP0146,47.0,26.0,9.1,46.0,56.0,7.6,40.0,84.5,1.0,2.1,11.3,1.0,Administration,Customer Support Representative,Bachelor's,Full-Time,Evening,Medium,High
+EMP0093,24.0,4.0,,41.0,56.0,6.5,60.0,85.7,1.2,1.2,22.2,5.0,Data Entry,Data Entry Operator,,Full-Time,Evening,Medium,High
+EMP0153,52.0,32.0,,51.0,49.0,6.2,57.0,96.5,10.3,2.2,12.4,1.0,Finance,Administrative Assistant,Intermediate,Part-Time,Morning,High,High
+EMP0223,59.0,,10.0,52.0,74.0,8.7,31.0,94.2,0.5,1.3,4.0,5.0,IT,Data Entry Operator,,Full-Time,Morning,Medium,High
+EMP0410,31.0,7.0,9.7,40.0,52.0,7.7,54.0,97.2,2.1,1.0,6.7,3.0,Finance,Office Assistant,Master's,Full-Time,Morning,Medium,Medium
+EMP0084,20.0,0.0,9.8,32.0,53.0,9.4,28.0,100.0,5.1,1.4,11.5,5.0,HR,Data Entry Operator,Master's,Part-Time,Evening,Medium,High
+EMP0249,52.0,28.0,9.5,52.0,64.0,9.0,,92.2,4.6,1.4,8.7,3.0,Finance,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0166,43.0,23.0,8.2,40.0,42.0,7.1,77.0,96.2,8.0,2.0,15.3,,Finance,Office Assistant,Master's,Full-Time,Morning,Medium,Medium
+EMP0164,56.0,27.0,9.6,44.0,48.0,8.3,41.0,90.8,1.7,1.9,16.4,3.0,Administration,Data Entry Operator,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0200,41.0,20.0,8.9,52.0,75.0,7.4,62.0,96.2,7.9,1.1,19.6,1.0,Data Entry,Office Assistant,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0232,26.0,0.0,8.0,29.0,48.0,7.8,54.0,98.0,1.2,1.3,15.7,5.0,Data Entry,Computer Operator,Intermediate,Contract,Evening,Low,Medium
+EMP0075,44.0,16.0,7.4,38.0,51.0,6.9,45.0,87.9,6.0,0.9,,2.0,Data Entry,Data Entry Operator,Diploma,Full-Time,Evening,Medium,Low
+EMP0311,52.0,25.0,9.2,45.0,41.0,8.3,55.0,81.6,0.1,2.2,0.2,4.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Morning,Low,Medium
+EMP0455,50.0,22.0,8.5,44.0,47.0,7.8,47.0,,4.4,2.4,7.4,3.0,HR,Office Assistant,Intermediate,Contract,Night,Medium,Medium
+EMP0254,57.0,28.0,8.9,38.0,20.0,8.8,97.0,95.4,2.1,0.8,18.9,1.0,Customer Support,Office Assistant,Intermediate,Full-Time,Evening,Medium,Medium
+EMP0120,58.0,34.0,8.8,52.0,,7.5,55.0,89.1,1.7,3.7,19.1,4.0,Data Entry,Computer Operator,Bachelor's,Contract,Evening,Medium,High
+EMP0285,,28.0,9.2,56.0,45.0,8.1,56.0,92.2,1.1,1.6,27.5,4.0,Customer Support,Computer Operator,Diploma,Full-Time,Evening,Medium,High
+EMP0302,48.0,20.0,7.8,37.0,24.0,7.1,77.0,94.9,1.3,1.4,12.1,5.0,Data Entry,Data Entry Operator,Master's,Full-Time,Night,Low,Medium
+EMP0483,37.0,14.0,6.7,31.0,29.0,5.9,58.0,89.5,0.3,2.6,8.9,2.0,IT,Administrative Assistant,,Full-Time,Evening,Low,Low
+EMP0357,44.0,15.0,6.6,57.0,70.0,5.9,74.0,100.0,9.3,1.4,16.7,1.0,IT,Computer Operator,Bachelor's,Full-Time,Morning,High,High
+EMP0403,41.0,19.0,9.0,43.0,55.0,7.7,51.0,86.5,8.1,1.2,8.1,3.0,Administration,Office Assistant,Bachelor's,Contract,Morning,High,Medium
+EMP0229,50.0,24.0,7.2,35.0,36.0,6.2,83.0,,10.8,2.3,0.1,5.0,Finance,Customer Support Representative,Master's,Part-Time,Evening,Medium,Medium
+EMP0262,37.0,12.0,8.7,40.0,48.0,7.2,56.0,86.6,4.5,2.3,21.9,3.0,IT,Office Assistant,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0238,24.0,2.0,7.9,30.0,53.0,6.5,39.0,93.7,5.0,0.8,5.9,5.0,Finance,Computer Operator,Intermediate,Full-Time,Night,Low,Medium
+EMP0438,46.0,19.0,8.2,39.0,50.0,6.6,46.0,94.8,4.7,2.8,12.5,,Finance,IT Support,Master's,Full-Time,Evening,Medium,High
+EMP0476,29.0,8.0,6.8,36.0,65.0,6.0,81.0,83.3,1.3,1.8,13.6,1.0,Data Entry,IT Support,Diploma,Full-Time,Morning,Low,Low
+EMP0037,37.0,10.0,7.2,32.0,37.0,6.0,54.0,92.5,2.6,1.6,8.3,1.0,Administration,Computer Operator,Intermediate,Part-Time,Night,Medium,Medium
+EMP0197,24.0,3.0,7.5,31.0,41.0,6.6,29.0,97.5,2.2,1.4,16.8,2.0,Data Entry,IT Support,Bachelor's,Full-Time,Evening,Low,Low
+EMP0140,26.0,2.0,5.7,33.0,54.0,4.9,67.0,90.7,2.4,1.6,13.7,4.0,Data Entry,IT Support,Bachelor's,Contract,Evening,Low,Medium
+EMP0368,25.0,5.0,7.2,28.0,48.0,6.0,55.0,,0.3,1.7,4.0,1.0,Data Entry,Office Assistant,Intermediate,Contract,Morning,Low,Low
+EMP0248,43.0,18.0,7.8,43.0,53.0,,157.0,92.8,14.8,1.4,16.2,4.0,Finance,Administrative Assistant,Bachelor's,Full-Time,Morning,High,Medium
+EMP0288,46.0,24.0,7.6,48.0,66.0,5.8,41.0,88.7,0.9,2.0,12.3,,Customer Support,IT Support,Diploma,Full-Time,Evening,Medium,High
+EMP0378,38.0,11.0,8.5,36.0,34.0,7.5,51.0,97.2,2.4,2.0,8.5,3.0,Administration,Data Entry Operator,Intermediate,Full-Time,Evening,Medium,Medium
+EMP0060,53.0,24.0,6.3,43.0,43.0,5.8,15.0,88.2,6.7,0.5,12.1,5.0,HR,Customer Support Representative,Bachelor's,Contract,Night,Medium,High
+EMP0112,54.0,33.0,6.3,56.0,71.0,5.7,32.0,90.1,0.9,3.0,13.0,2.0,Administration,Office Assistant,Bachelor's,Full-Time,Night,Medium,High
+EMP0090,54.0,26.0,6.7,47.0,56.0,5.5,,98.3,3.2,1.1,9.9,4.0,Data Entry,Computer Operator,Master's,Full-Time,Evening,Low,High
+EMP0267,,35.0,6.5,49.0,27.0,6.6,30.0,93.0,12.6,1.3,3.3,3.0,Data Entry,IT Support,Bachelor's,Full-Time,Evening,High,Low
+EMP0007,38.0,12.0,7.5,32.0,40.0,7.0,59.0,87.5,0.1,2.1,20.7,5.0,Administration,Customer Support Representative,Master's,Part-Time,Night,Low,High
+EMP0457,54.0,30.0,7.9,39.0,23.0,,25.0,92.9,4.1,1.8,16.7,2.0,HR,Computer Operator,Intermediate,Full-Time,Night,Medium,Medium
+EMP0348,31.0,6.0,8.8,33.0,58.0,7.4,61.0,98.1,5.6,1.9,15.9,4.0,Customer Support,Office Assistant,Diploma,Full-Time,Night,Medium,Low
+EMP0341,26.0,2.0,7.2,27.0,32.0,6.5,58.0,85.3,0.2,1.0,,5.0,,Administrative Assistant,Diploma,Contract,Evening,Low,Medium
+EMP0159,58.0,32.0,8.9,53.0,38.0,8.7,60.0,100.0,0.2,3.1,15.8,4.0,IT,Office Assistant,Bachelor's,Part-Time,Morning,Medium,High
+EMP0151,44.0,18.0,8.2,39.0,57.0,7.0,39.0,92.0,0.5,1.6,12.7,3.0,IT,Computer Operator,Diploma,Full-Time,Morning,Medium,High
+EMP0178,21.0,0.0,8.3,28.0,44.0,6.8,16.0,100.0,4.1,3.4,15.4,5.0,Customer Support,Customer Support Representative,Master's,Full-Time,Morning,Medium,High
+EMP0397,48.0,24.0,7.2,40.0,40.0,6.2,42.0,91.0,3.8,1.2,7.7,3.0,Customer Support,Data Entry Operator,Diploma,Full-Time,Morning,Medium,Medium
+EMP0185,20.0,0.0,7.9,42.0,56.0,7.1,93.0,86.8,0.4,1.9,10.6,5.0,IT,Data Entry Operator,Bachelor's,Contract,Evening,Medium,Low
+EMP0318,44.0,19.0,7.5,44.0,42.0,,31.0,97.6,2.6,2.1,5.2,4.0,Finance,Data Entry Operator,Bachelor's,Full-Time,Night,Medium,Medium
+EMP0011,43.0,19.0,9.2,47.0,45.0,7.5,35.0,,3.2,1.0,,5.0,IT,Office Assistant,Bachelor's,Contract,Morning,Medium,High
+EMP0384,28.0,1.0,,33.0,,6.6,18.0,96.5,1.2,0.7,11.8,5.0,Administration,Customer Support Representative,,Full-Time,Night,Medium,High
+EMP0104,43.0,16.0,8.9,39.0,30.0,7.3,75.0,87.4,0.4,0.7,28.5,1.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Evening,High,Medium
+EMP0082,28.0,4.0,6.4,33.0,44.0,5.7,49.0,96.8,1.0,1.7,13.9,1.0,IT,IT Support,Intermediate,Full-Time,Evening,Low,Low
+EMP0039,,,7.1,35.0,38.0,6.6,46.0,94.4,4.4,1.4,15.8,1.0,Data Entry,Computer Operator,Intermediate,Full-Time,Morning,Medium,Low
+EMP0317,37.0,13.0,7.7,47.0,70.0,,22.0,90.9,2.1,1.7,11.0,5.0,Customer Support,Computer Operator,Diploma,Part-Time,Morning,Medium,High
+EMP0168,51.0,23.0,7.7,38.0,24.0,6.4,53.0,,1.5,1.0,19.8,5.0,Data Entry,Administrative Assistant,Bachelor's,Full-Time,Evening,Low,High
+EMP0475,55.0,32.0,7.0,50.0,48.0,6.2,42.0,90.6,3.0,0.9,6.0,5.0,Data Entry,Computer Operator,,Full-Time,Evening,Medium,High
+EMP0299,36.0,8.0,7.3,34.0,46.0,7.0,50.0,84.1,1.0,2.0,16.5,5.0,Customer Support,Computer Operator,Diploma,Full-Time,Morning,Low,Low
+EMP0405,33.0,13.0,7.6,43.0,55.0,6.1,36.0,87.6,3.5,1.4,24.9,1.0,Finance,Administrative Assistant,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0199,25.0,4.0,8.6,38.0,46.0,7.5,68.0,88.8,5.8,0.3,20.8,2.0,Data Entry,Office Assistant,Diploma,Contract,Evening,Medium,Low
+EMP0377,36.0,,7.5,37.0,32.0,6.7,45.0,92.7,7.0,1.1,6.4,4.0,Data Entry,Administrative Assistant,Intermediate,Full-Time,Night,High,Low
+EMP0147,39.0,11.0,,31.0,37.0,6.4,56.0,86.5,6.6,2.1,8.0,3.0,Administration,Computer Operator,Bachelor's,Part-Time,Evening,Medium,Low
+EMP0396,41.0,21.0,7.2,39.0,33.0,,59.0,92.1,0.3,2.2,14.3,3.0,Customer Support,Computer Operator,Diploma,Full-Time,Morning,Low,Low
+EMP0148,49.0,27.0,9.1,45.0,48.0,,75.0,95.6,1.4,6.8,4.6,1.0,IT,IT Support,Diploma,Full-Time,Evening,Medium,Low
+EMP0484,58.0,29.0,5.7,46.0,47.0,4.5,,83.4,9.1,1.1,15.5,4.0,Data Entry,Administrative Assistant,Bachelor's,Contract,Morning,High,Low
+EMP0290,40.0,14.0,6.8,36.0,41.0,5.9,69.0,95.3,19.8,2.4,15.0,2.0,Administration,Data Entry Operator,Diploma,Full-Time,Night,Medium,Low
+EMP0124,34.0,13.0,8.2,47.0,,7.3,53.0,92.7,7.0,0.8,4.7,5.0,Finance,IT Support,Intermediate,Full-Time,Morning,Medium,High
+EMP0372,59.0,35.0,7.0,53.0,46.0,6.6,53.0,92.4,1.2,1.1,21.8,2.0,IT,IT Support,Intermediate,Full-Time,Morning,Medium,High
+EMP0097,26.0,1.0,8.0,33.0,57.0,6.4,69.0,95.3,2.0,0.1,,4.0,Finance,Computer Operator,Bachelor's,Contract,Morning,Low,Medium
+EMP0144,25.0,5.0,8.1,34.0,40.0,7.1,58.0,,0.2,0.1,,1.0,Finance,Computer Operator,Master's,Full-Time,Evening,Low,Low
+EMP0240,51.0,30.0,8.2,55.0,56.0,7.3,57.0,94.7,3.3,3.8,24.6,5.0,HR,Administrative Assistant,Bachelor's,Contract,Morning,Medium,High
+EMP0276,26.0,0.0,9.1,38.0,,8.4,69.0,87.6,1.5,1.7,13.5,,Administration,Office Assistant,,Full-Time,Morning,Low,Low
+EMP0098,28.0,6.0,6.8,36.0,49.0,6.2,,91.0,2.0,1.1,19.7,4.0,IT,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0353,21.0,0.0,7.0,31.0,49.0,6.1,37.0,91.5,7.3,0.9,12.7,5.0,IT,Computer Operator,Diploma,Part-Time,Evening,Medium,Medium
+EMP0123,34.0,9.0,,38.0,35.0,6.5,62.0,89.0,8.6,1.9,1.9,5.0,Customer Support,Office Assistant,Intermediate,Full-Time,Morning,Medium,Low
+EMP0184,52.0,31.0,6.6,56.0,33.0,5.1,52.0,88.1,0.4,1.7,0.0,1.0,IT,IT Support,Master's,Contract,Morning,Low,Medium
+EMP0203,52.0,31.0,9.7,52.0,,8.3,74.0,91.9,1.3,2.2,14.0,3.0,Customer Support,Customer Support Representative,Diploma,Full-Time,Morning,Medium,High
+EMP0247,39.0,10.0,8.9,45.0,47.0,7.8,,88.7,0.3,1.2,11.5,2.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Evening,Medium,Low
+EMP0308,48.0,25.0,7.3,53.0,58.0,5.7,44.0,100.0,4.0,2.8,32.9,2.0,HR,IT Support,Diploma,Full-Time,Morning,Medium,High
+EMP0423,55.0,28.0,8.2,39.0,31.0,6.7,59.0,92.5,0.6,1.8,2.4,2.0,Administration,Administrative Assistant,Intermediate,Full-Time,Morning,Medium,Low
+EMP0354,51.0,23.0,6.6,55.0,58.0,6.3,17.0,100.0,4.5,2.2,27.9,3.0,Customer Support,Data Entry Operator,Intermediate,Full-Time,Evening,Medium,High
+EMP0303,25.0,2.0,8.2,33.0,58.0,7.3,78.0,87.7,3.8,0.6,3.0,3.0,IT,Data Entry Operator,Bachelor's,Full-Time,Morning,Low,Low
+EMP0399,31.0,7.0,6.4,35.0,38.0,4.7,75.0,88.7,6.3,1.0,15.8,3.0,Finance,Computer Operator,Diploma,Full-Time,Morning,High,Medium
+EMP0287,46.0,24.0,8.1,51.0,65.0,6.7,71.0,92.3,1.1,0.6,13.6,4.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Morning,High,High
+EMP0126,32.0,8.0,,32.0,80.0,7.1,65.0,100.0,0.2,1.2,13.2,1.0,Finance,Data Entry Operator,Diploma,Full-Time,Morning,Low,Medium
+EMP0305,60.0,35.0,6.6,59.0,51.0,6.1,46.0,85.9,0.6,1.9,21.0,5.0,HR,Office Assistant,Bachelor's,Full-Time,Night,Medium,High
+EMP0224,20.0,0.0,8.6,30.0,47.0,7.0,50.0,87.3,1.7,0.5,13.8,2.0,Administration,Computer Operator,Diploma,Full-Time,Evening,Low,Low
+EMP0422,24.0,0.0,8.2,21.0,40.0,7.7,55.0,90.2,2.5,2.4,13.2,3.0,Customer Support,Computer Operator,Intermediate,Part-Time,Morning,Low,Low
+EMP0220,59.0,35.0,7.6,46.0,37.0,6.5,72.0,92.0,3.8,1.3,2.2,1.0,IT,IT Support,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0130,23.0,0.0,8.7,31.0,,7.3,46.0,90.3,0.3,0.7,19.9,5.0,Finance,Customer Support Representative,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0424,53.0,27.0,8.2,49.0,60.0,7.7,68.0,100.0,0.8,2.5,4.2,3.0,,Computer Operator,Diploma,Full-Time,Morning,Medium,High
+EMP0292,52.0,23.0,7.8,50.0,45.0,,43.0,94.8,3.5,1.1,19.8,5.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Night,Medium,High
+EMP0493,44.0,23.0,6.1,42.0,32.0,5.6,24.0,95.2,4.0,1.1,14.8,5.0,Customer Support,Customer Support Representative,Bachelor's,Full-Time,Morning,Medium,High
+EMP0394,58.0,32.0,5.7,52.0,37.0,4.2,37.0,83.7,0.2,2.3,22.9,5.0,,Administrative Assistant,Intermediate,Full-Time,Evening,Medium,Medium
+EMP0480,54.0,31.0,6.9,54.0,56.0,6.6,41.0,98.2,5.4,2.7,15.8,5.0,Administration,Computer Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0358,41.0,19.0,8.9,49.0,62.0,8.1,40.0,91.0,4.4,1.0,15.3,2.0,Customer Support,Office Assistant,Master's,Full-Time,Evening,High,High
+EMP0297,,0.0,8.7,34.0,40.0,7.9,,95.8,2.6,1.9,12.7,2.0,Finance,Customer Support Representative,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0370,49.0,20.0,6.8,38.0,36.0,6.0,25.0,97.8,12.4,2.0,10.3,4.0,IT,Office Assistant,Intermediate,Full-Time,Evening,Medium,Low
+EMP0343,39.0,12.0,8.9,32.0,50.0,,45.0,100.0,3.6,2.3,10.8,5.0,Data Entry,IT Support,Intermediate,Full-Time,Morning,Medium,Low
+EMP0113,56.0,32.0,7.4,52.0,60.0,7.2,62.0,93.5,4.0,1.1,13.6,5.0,Customer Support,Computer Operator,Bachelor's,Contract,Morning,Medium,High
+EMP0180,47.0,26.0,6.0,39.0,55.0,5.2,62.0,90.2,0.1,1.0,26.1,1.0,Customer Support,Data Entry Operator,Diploma,Full-Time,Evening,Low,Low
+EMP0419,56.0,27.0,,56.0,47.0,8.2,64.0,90.0,3.4,0.1,13.8,3.0,IT,Data Entry Operator,Bachelor's,Contract,Night,Medium,High
+EMP0342,55.0,32.0,7.5,52.0,26.0,6.0,63.0,91.5,6.6,0.9,10.8,4.0,HR,Computer Operator,Master's,Full-Time,Morning,Medium,Medium
+EMP0333,28.0,5.0,7.7,35.0,63.0,6.8,54.0,,2.9,1.2,23.2,3.0,HR,Data Entry Operator,,Full-Time,Morning,Medium,Medium
+EMP0487,42.0,17.0,,45.0,56.0,6.3,,86.5,1.1,5.8,21.7,5.0,HR,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0363,52.0,29.0,7.6,41.0,31.0,7.6,56.0,85.3,0.7,3.0,19.4,5.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0234,45.0,18.0,8.1,45.0,56.0,6.6,47.0,95.3,0.8,0.4,10.7,3.0,HR,Data Entry Operator,Diploma,Full-Time,Evening,Medium,High
+EMP0473,44.0,17.0,7.4,40.0,49.0,6.8,39.0,90.5,5.2,0.5,11.2,5.0,Customer Support,Customer Support Representative,Bachelor's,Contract,Evening,Medium,Medium
+EMP0165,52.0,30.0,8.3,48.0,57.0,7.4,47.0,82.0,5.4,0.7,9.1,1.0,Customer Support,Computer Operator,Bachelor's,Part-Time,Morning,High,Medium
+EMP0137,55.0,35.0,8.2,54.0,47.0,7.7,41.0,,10.3,2.0,8.4,1.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Morning,High,High
+EMP0198,53.0,28.0,7.7,54.0,45.0,7.7,50.0,90.5,5.2,2.5,,3.0,Customer Support,Administrative Assistant,Intermediate,Full-Time,Evening,Medium,High
+EMP0259,54.0,25.0,8.1,42.0,36.0,7.6,65.0,96.0,0.4,0.6,14.6,2.0,Administration,Data Entry Operator,Bachelor's,Full-Time,Morning,Low,High
+EMP0233,35.0,12.0,9.9,32.0,51.0,8.1,15.0,94.2,6.1,1.1,8.0,4.0,Finance,IT Support,Diploma,Full-Time,Evening,Medium,High
+EMP0116,20.0,0.0,5.0,31.0,50.0,5.6,,81.9,0.3,1.9,19.2,1.0,Finance,Computer Operator,Bachelor's,Full-Time,Evening,Low,Low
+EMP0121,46.0,23.0,9.0,44.0,39.0,7.9,57.0,92.9,4.3,2.0,17.9,4.0,Administration,Computer Operator,Intermediate,Full-Time,Night,Medium,High
+EMP0352,53.0,28.0,6.9,57.0,89.0,5.6,55.0,91.6,0.1,1.1,16.6,3.0,IT,Computer Operator,Bachelor's,Full-Time,Night,Medium,High
+EMP0225,,6.0,7.1,19.0,20.0,6.5,37.0,87.7,4.4,2.6,8.1,3.0,Finance,Computer Operator,Bachelor's,Part-Time,Morning,Low,Low
+EMP0406,47.0,20.0,8.5,35.0,36.0,8.0,71.0,84.7,0.6,2.1,14.2,,Data Entry,Computer Operator,Intermediate,Full-Time,Night,Medium,High
+EMP0437,51.0,24.0,7.4,41.0,45.0,,68.0,96.4,8.0,0.8,3.5,4.0,HR,Data Entry Operator,Diploma,Full-Time,Morning,High,Medium
+EMP0128,,35.0,7.2,55.0,,6.8,73.0,100.0,4.6,1.4,8.8,4.0,Data Entry,Computer Operator,Master's,Full-Time,Morning,Medium,High
+EMP0286,27.0,2.0,8.8,31.0,43.0,,,99.0,1.6,1.0,13.2,2.0,HR,Computer Operator,Diploma,Part-Time,Morning,Low,Medium
+EMP0415,58.0,35.0,8.0,51.0,54.0,6.4,57.0,100.0,10.7,1.9,,1.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Morning,High,Low
+EMP0108,41.0,18.0,,29.0,20.0,9.3,66.0,89.6,6.5,1.6,12.0,4.0,Data Entry,IT Support,Bachelor's,Part-Time,Morning,High,Low
+EMP0374,32.0,10.0,8.1,35.0,55.0,7.5,32.0,93.3,5.6,2.4,4.8,1.0,Administration,IT Support,Intermediate,Full-Time,Morning,Low,Medium
+EMP0371,54.0,29.0,7.8,51.0,65.0,6.3,87.0,87.4,9.7,0.6,12.3,4.0,Administration,Office Assistant,Diploma,Contract,Morning,Medium,Medium
+EMP0134,58.0,31.0,7.4,42.0,33.0,6.7,79.0,95.2,10.9,1.6,17.0,1.0,Administration,Data Entry Operator,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0400,45.0,18.0,8.5,39.0,27.0,7.1,81.0,95.8,5.0,0.4,1.6,5.0,Data Entry,Computer Operator,Intermediate,Full-Time,Night,Medium,Low
+EMP0045,47.0,22.0,8.4,49.0,41.0,7.4,43.0,92.9,2.4,7.2,11.0,5.0,,Data Entry Operator,Intermediate,Full-Time,Morning,Medium,High
+EMP0466,53.0,33.0,8.3,52.0,43.0,7.3,62.0,,5.8,0.9,12.2,5.0,Finance,Administrative Assistant,Master's,Full-Time,Night,High,High
+EMP0066,27.0,,8.6,31.0,52.0,6.7,52.0,92.4,1.0,1.8,0.0,5.0,Finance,Computer Operator,Diploma,Full-Time,Evening,Low,Low
+EMP0284,57.0,35.0,10.0,65.0,50.0,9.3,48.0,89.9,2.2,0.9,17.8,4.0,Customer Support,Computer Operator,Diploma,Contract,Evening,High,High
+EMP0086,43.0,20.0,8.3,38.0,42.0,7.5,73.0,94.9,19.2,1.9,20.9,5.0,HR,Computer Operator,Intermediate,Contract,Morning,Medium,High
+EMP0243,54.0,32.0,7.8,39.0,51.0,7.1,59.0,91.6,2.6,1.5,,4.0,,Administrative Assistant,Bachelor's,Contract,Morning,Medium,Medium
+EMP0187,21.0,0.0,8.4,28.0,48.0,7.7,57.0,94.9,0.1,2.9,11.5,2.0,Data Entry,Office Assistant,Intermediate,Full-Time,Morning,Low,Low
+EMP0387,20.0,,6.2,36.0,52.0,5.4,69.0,91.6,2.6,2.1,16.2,3.0,Administration,Data Entry Operator,Master's,Full-Time,Morning,Medium,Medium
+EMP0160,25.0,1.0,9.8,28.0,57.0,8.4,66.0,84.2,2.0,1.5,9.9,4.0,Customer Support,Customer Support Representative,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0013,59.0,35.0,7.6,51.0,51.0,7.8,37.0,95.3,10.3,1.8,11.2,,IT,Office Assistant,Intermediate,Full-Time,Morning,Medium,High
+EMP0036,58.0,32.0,8.3,54.0,50.0,7.3,66.0,94.2,4.6,1.6,4.8,1.0,Administration,Office Assistant,Bachelor's,Full-Time,Night,Medium,Medium
+EMP0029,35.0,9.0,7.5,37.0,41.0,6.2,73.0,86.7,1.1,0.7,21.5,1.0,Finance,Data Entry Operator,Diploma,Contract,Morning,Medium,Medium
+EMP0171,60.0,35.0,9.8,51.0,29.0,8.8,53.0,98.5,12.2,0.7,15.1,2.0,Finance,Computer Operator,Bachelor's,Contract,Morning,High,Medium
+EMP0143,21.0,0.0,8.5,25.0,42.0,6.7,66.0,100.0,2.5,1.2,18.4,5.0,Finance,IT Support,Bachelor's,Full-Time,Night,Low,Low
+EMP0417,52.0,29.0,6.8,39.0,40.0,5.5,,,4.7,0.9,11.4,,Customer Support,Administrative Assistant,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0425,50.0,23.0,6.7,39.0,38.0,5.3,63.0,87.6,2.0,1.5,12.0,4.0,Customer Support,Computer Operator,Intermediate,Full-Time,Morning,Low,Medium
+EMP0222,37.0,13.0,7.6,33.0,45.0,7.1,47.0,91.1,1.5,0.4,,,Data Entry,Computer Operator,Intermediate,Full-Time,Morning,Low,Low
+EMP0096,47.0,22.0,9.2,40.0,33.0,9.7,69.0,92.3,1.1,1.0,12.6,1.0,Administration,IT Support,Bachelor's,Part-Time,Morning,Low,High
+EMP0052,59.0,33.0,5.7,46.0,42.0,4.9,62.0,93.4,4.0,1.4,9.2,2.0,Finance,Office Assistant,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0241,28.0,0.0,7.3,30.0,26.0,5.4,82.0,89.9,0.8,0.9,7.3,1.0,Data Entry,Computer Operator,,Part-Time,Night,Low,Low
+EMP0376,38.0,,8.3,43.0,,7.8,31.0,90.6,0.1,0.5,5.0,4.0,Administration,Computer Operator,Master's,Full-Time,Evening,Medium,Medium
+EMP0382,45.0,16.0,8.1,32.0,34.0,7.1,51.0,87.2,3.6,1.6,16.3,3.0,Customer Support,Customer Support Representative,Diploma,Full-Time,Evening,Low,Low
+EMP0179,21.0,0.0,8.5,34.0,52.0,7.2,79.0,94.9,0.2,0.1,13.8,2.0,Customer Support,Administrative Assistant,Diploma,Full-Time,Evening,Medium,Low
+EMP0042,45.0,24.0,8.4,47.0,62.0,6.7,53.0,85.5,0.6,0.9,14.1,4.0,IT,Administrative Assistant,,Contract,Morning,Medium,High
+EMP0440,43.0,17.0,6.4,39.0,61.0,4.6,,86.1,1.0,2.3,23.4,5.0,Administration,Office Assistant,Bachelor's,Full-Time,Night,Low,High
+EMP0391,59.0,31.0,10.1,46.0,33.0,8.4,40.0,,2.4,2.1,8.4,2.0,Data Entry,Administrative Assistant,Master's,Full-Time,Evening,Medium,Medium
+EMP0207,48.0,28.0,7.8,44.0,51.0,6.4,55.0,94.4,3.1,1.8,8.5,5.0,Data Entry,Office Assistant,Bachelor's,Full-Time,Night,Medium,High
+EMP0283,49.0,23.0,7.8,38.0,30.0,7.0,51.0,92.8,3.6,1.3,10.5,5.0,HR,IT Support,Intermediate,Full-Time,Morning,Low,High
+EMP0255,59.0,,9.4,53.0,49.0,,61.0,92.5,5.3,2.1,8.3,5.0,Administration,Office Assistant,Bachelor's,Full-Time,Morning,Medium,High
+EMP0416,55.0,26.0,7.5,48.0,51.0,,71.0,97.0,1.0,0.5,0.0,1.0,IT,Office Assistant,Bachelor's,Full-Time,Morning,Low,Medium
+EMP0005,40.0,18.0,7.0,38.0,40.0,5.9,55.0,90.0,4.2,1.1,14.6,1.0,Administration,Data Entry Operator,Master's,Full-Time,Morning,Medium,Medium
+EMP0257,54.0,25.0,6.0,42.0,29.0,5.4,64.0,98.2,1.7,1.0,7.3,5.0,Administration,IT Support,Intermediate,Full-Time,Morning,Medium,High
+EMP0453,32.0,9.0,6.7,29.0,42.0,5.9,57.0,96.0,1.0,1.8,20.5,4.0,Administration,Data Entry Operator,Intermediate,Full-Time,Evening,Low,Medium
+EMP0101,53.0,24.0,7.3,38.0,,7.1,,77.6,0.5,1.9,18.3,4.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Morning,Low,Medium
+EMP0227,44.0,22.0,7.7,50.0,52.0,6.7,27.0,91.3,0.0,0.9,19.3,2.0,Data Entry,Office Assistant,Bachelor's,Full-Time,Morning,Medium,High
+EMP0432,35.0,,7.7,27.0,43.0,7.2,80.0,94.0,4.6,3.6,9.1,5.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0214,38.0,15.0,7.4,42.0,53.0,7.4,26.0,94.4,3.0,2.7,19.8,5.0,Data Entry,Office Assistant,,Full-Time,Morning,High,Medium
+EMP0426,29.0,7.0,8.2,36.0,35.0,6.4,33.0,98.6,9.8,1.4,9.0,3.0,Customer Support,IT Support,Bachelor's,Full-Time,Evening,High,Medium
+EMP0172,31.0,11.0,9.5,38.0,47.0,8.6,37.0,89.7,7.8,0.3,12.9,2.0,Customer Support,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0099,27.0,1.0,6.1,29.0,44.0,4.0,38.0,100.0,1.9,1.0,11.7,4.0,Administration,Office Assistant,Bachelor's,Full-Time,Morning,Low,Low
+EMP0293,47.0,21.0,8.3,53.0,68.0,7.5,68.0,87.9,3.5,1.7,8.8,3.0,IT,Data Entry Operator,Intermediate,Full-Time,Morning,High,High
+EMP0216,51.0,24.0,5.8,41.0,35.0,4.4,38.0,89.6,1.4,1.8,5.1,3.0,HR,Data Entry Operator,Diploma,Full-Time,Night,Low,Low
+EMP0062,55.0,33.0,9.4,45.0,38.0,9.0,65.0,97.5,0.2,2.4,14.6,4.0,Data Entry,Data Entry Operator,Intermediate,Full-Time,Evening,Medium,High
+EMP0048,54.0,34.0,9.8,55.0,46.0,8.6,57.0,98.9,0.0,2.3,12.5,2.0,HR,IT Support,Bachelor's,Full-Time,Night,Medium,High
+EMP0033,26.0,0.0,8.6,33.0,55.0,8.1,44.0,,0.4,1.1,14.2,1.0,Customer Support,IT Support,Bachelor's,Full-Time,Morning,Low,Medium
+EMP0268,55.0,28.0,7.3,45.0,48.0,6.9,51.0,,0.2,2.7,0.1,4.0,Administration,Administrative Assistant,Diploma,Contract,Evening,Low,Low
+EMP0328,21.0,0.0,7.0,27.0,27.0,6.4,57.0,93.2,3.5,0.8,17.6,1.0,IT,Computer Operator,Diploma,Full-Time,Evening,Medium,Medium
+EMP0201,30.0,9.0,6.8,32.0,41.0,6.3,47.0,88.1,9.0,1.0,9.7,5.0,HR,Customer Support Representative,Intermediate,Full-Time,Evening,Medium,Low
+EMP0451,,6.0,8.1,31.0,60.0,6.7,62.0,95.8,5.3,1.6,0.0,3.0,,Computer Operator,Bachelor's,Contract,Morning,Medium,Low
+EMP0028,47.0,25.0,6.2,40.0,62.0,5.3,64.0,95.9,4.6,0.6,22.6,4.0,Finance,Administrative Assistant,Master's,Full-Time,Evening,Medium,Medium
+EMP0393,35.0,10.0,9.5,39.0,49.0,8.7,51.0,96.0,0.3,1.4,8.2,1.0,Finance,Customer Support Representative,Master's,Full-Time,Evening,Medium,Medium
+EMP0231,54.0,29.0,9.0,47.0,,8.3,53.0,94.9,0.4,1.5,15.5,5.0,Data Entry,Office Assistant,Bachelor's,Full-Time,Morning,Medium,High
+EMP0261,48.0,20.0,10.8,35.0,58.0,9.9,91.0,90.9,3.4,2.0,13.3,4.0,HR,Administrative Assistant,Diploma,Part-Time,Morning,Medium,Medium
+EMP0289,53.0,25.0,8.8,39.0,43.0,7.9,54.0,92.7,0.5,2.0,19.4,3.0,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0163,28.0,0.0,6.9,27.0,49.0,6.7,75.0,92.6,1.2,1.6,6.4,2.0,Data Entry,Office Assistant,Master's,Full-Time,Morning,Medium,Low
+EMP0429,20.0,0.0,8.1,26.0,53.0,6.7,66.0,89.5,1.2,3.6,11.7,5.0,Finance,Computer Operator,Intermediate,Contract,Evening,Medium,Medium
+EMP0139,51.0,,5.8,48.0,33.0,4.8,78.0,98.5,5.9,2.7,17.2,1.0,HR,Customer Support Representative,Diploma,Part-Time,Morning,Low,Low
+EMP0063,33.0,7.0,9.0,41.0,40.0,7.8,53.0,92.7,1.1,1.0,7.1,2.0,HR,Data Entry Operator,Intermediate,Full-Time,Morning,Low,Low
+EMP0136,,23.0,7.9,41.0,35.0,7.5,63.0,91.1,2.3,3.2,7.1,2.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0129,51.0,22.0,8.8,54.0,55.0,8.4,61.0,85.3,0.3,1.4,10.3,2.0,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0482,55.0,31.0,7.3,48.0,50.0,,25.0,91.9,4.0,2.9,17.6,4.0,IT,Computer Operator,Intermediate,Full-Time,Morning,Medium,High
+EMP0009,30.0,8.0,8.6,23.0,53.0,6.9,72.0,99.0,1.2,0.8,25.3,1.0,Customer Support,Administrative Assistant,Diploma,Part-Time,Night,Low,Low
+EMP0327,46.0,,7.3,46.0,64.0,,72.0,93.0,1.1,1.3,32.7,2.0,Data Entry,Administrative Assistant,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0469,23.0,0.0,7.5,29.0,32.0,5.9,65.0,,3.4,1.2,12.3,4.0,Customer Support,Administrative Assistant,Bachelor's,Full-Time,Night,Medium,Low
+EMP0065,34.0,13.0,8.7,43.0,53.0,7.8,31.0,93.6,0.8,1.5,15.9,1.0,Finance,Administrative Assistant,Bachelor's,Full-Time,Evening,Medium,High
+EMP0301,49.0,26.0,,57.0,38.0,8.2,44.0,91.1,0.1,1.3,19.1,2.0,Data Entry,Office Assistant,Intermediate,Part-Time,Morning,High,Medium
+EMP0015,22.0,0.0,7.2,40.0,60.0,6.7,50.0,100.0,19.0,1.7,16.2,2.0,IT,Administrative Assistant,Intermediate,Full-Time,Night,High,Medium
+EMP0157,60.0,35.0,6.5,56.0,38.0,5.4,63.0,81.8,3.6,2.4,4.5,3.0,Data Entry,Administrative Assistant,Diploma,Contract,Morning,Medium,Medium
+EMP0041,28.0,0.0,6.6,35.0,60.0,6.1,42.0,87.5,2.0,2.0,16.9,1.0,IT,Computer Operator,Intermediate,Full-Time,Evening,Medium,Low
+EMP0380,45.0,21.0,8.0,38.0,52.0,6.8,73.0,99.7,5.4,1.2,6.6,2.0,Administration,Computer Operator,Master's,Part-Time,Evening,Medium,Low
+EMP0465,45.0,16.0,6.1,34.0,34.0,5.6,60.0,90.1,2.1,1.0,10.6,2.0,Administration,Computer Operator,Intermediate,Full-Time,Evening,Low,Low
+EMP0407,24.0,0.0,8.3,32.0,47.0,7.1,50.0,81.9,1.0,1.1,6.6,4.0,IT,Administrative Assistant,Master's,Full-Time,Morning,Low,Low
+EMP0217,26.0,,8.2,38.0,55.0,7.1,36.0,97.6,3.3,0.2,14.0,3.0,Customer Support,Customer Support Representative,,Full-Time,Morning,Medium,Medium
+EMP0280,31.0,9.0,8.1,29.0,40.0,6.6,55.0,92.9,5.8,1.1,4.2,1.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Evening,Medium,Low
+EMP0439,39.0,17.0,10.0,37.0,40.0,9.3,89.0,95.6,3.9,1.3,19.2,5.0,HR,Data Entry Operator,Bachelor's,Full-Time,Evening,Medium,High
+EMP0435,21.0,0.0,7.2,24.0,40.0,6.5,60.0,86.7,3.2,2.3,5.5,5.0,Customer Support,IT Support,Master's,Contract,Morning,Low,Low
+EMP0338,44.0,22.0,8.6,39.0,44.0,7.6,53.0,98.1,2.4,1.0,0.9,3.0,,Customer Support Representative,Diploma,Full-Time,Morning,Low,High
+EMP0237,31.0,3.0,8.4,28.0,47.0,6.9,50.0,89.1,0.7,1.5,5.0,2.0,HR,Office Assistant,Intermediate,Full-Time,Night,Low,Low
+EMP0208,22.0,0.0,9.1,25.0,,8.4,31.0,88.0,2.7,0.8,0.0,4.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0213,22.0,,6.7,28.0,37.0,5.7,54.0,93.5,4.9,0.1,16.3,3.0,Administration,IT Support,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0296,38.0,12.0,7.5,25.0,28.0,5.3,69.0,88.4,5.5,1.9,10.6,2.0,Administration,Data Entry Operator,Diploma,Contract,Evening,Medium,Low
+EMP0462,48.0,27.0,8.6,48.0,57.0,7.9,45.0,91.3,2.8,1.4,,5.0,HR,Office Assistant,Intermediate,Contract,Evening,Low,High
+EMP0252,27.0,3.0,9.0,42.0,52.0,7.9,72.0,100.0,9.7,0.1,3.6,1.0,IT,Computer Operator,Bachelor's,Full-Time,Morning,High,Medium
+EMP0494,54.0,26.0,8.4,33.0,50.0,7.9,45.0,89.1,1.4,1.0,8.7,3.0,IT,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0463,45.0,16.0,8.2,34.0,37.0,7.9,48.0,95.0,0.3,2.7,2.6,2.0,Finance,Computer Operator,Diploma,Full-Time,Night,Low,Medium
+EMP0304,54.0,25.0,,35.0,34.0,7.2,48.0,90.8,0.3,0.1,1.4,1.0,HR,Data Entry Operator,Bachelor's,Full-Time,Evening,Low,Low
+EMP0351,47.0,20.0,8.9,38.0,37.0,8.1,42.0,98.3,0.0,2.5,4.4,2.0,,Computer Operator,Master's,Full-Time,Morning,Low,Medium
+EMP0270,23.0,1.0,6.2,43.0,58.0,5.0,70.0,87.3,0.6,1.2,11.3,5.0,IT,Computer Operator,Bachelor's,Full-Time,Evening,Low,High
+EMP0202,35.0,,8.4,47.0,64.0,6.7,51.0,88.3,23.2,1.8,13.7,2.0,Administration,Administrative Assistant,Diploma,Full-Time,Morning,Medium,High
+EMP0162,46.0,22.0,8.0,40.0,51.0,6.4,46.0,92.4,0.6,1.0,17.6,3.0,Administration,IT Support,Bachelor's,Full-Time,Morning,Low,High
+EMP0044,39.0,15.0,8.3,35.0,51.0,,81.0,95.6,7.3,1.8,0.0,4.0,Customer Support,Customer Support Representative,,Full-Time,Morning,Medium,Low
+EMP0218,60.0,31.0,,47.0,50.0,6.7,98.0,92.8,0.2,0.9,25.3,2.0,HR,Computer Operator,Intermediate,Part-Time,Night,Medium,High
+EMP0402,,35.0,8.3,43.0,40.0,7.3,63.0,91.6,6.5,7.3,0.2,2.0,Finance,Computer Operator,Bachelor's,Full-Time,Evening,Medium,Low
+EMP0191,51.0,27.0,7.5,49.0,66.0,6.5,62.0,91.3,4.3,0.1,9.2,2.0,Administration,Office Assistant,Intermediate,Full-Time,Morning,Medium,Medium
+EMP0310,54.0,33.0,8.7,42.0,46.0,8.5,87.0,96.3,0.4,0.1,10.5,,Customer Support,IT Support,Intermediate,Contract,Morning,Medium,High
+EMP0260,44.0,16.0,6.2,35.0,43.0,5.2,41.0,83.5,2.9,0.7,8.6,5.0,Finance,Customer Support Representative,Bachelor's,Full-Time,Night,Low,Medium
+EMP0106,54.0,27.0,8.4,36.0,43.0,7.4,44.0,87.8,4.3,1.0,5.3,2.0,Data Entry,Office Assistant,Intermediate,Part-Time,Morning,Medium,Medium
+EMP0054,,0.0,8.6,31.0,43.0,8.1,42.0,96.5,3.2,1.9,12.6,4.0,,Computer Operator,Master's,Full-Time,Night,Medium,Medium
+EMP0390,44.0,24.0,7.7,41.0,49.0,6.0,42.0,89.0,0.5,1.9,19.4,5.0,Administration,Customer Support Representative,Intermediate,Full-Time,Night,Low,High
+EMP0002,48.0,28.0,7.9,40.0,53.0,6.3,20.0,86.6,0.1,2.4,14.1,4.0,Data Entry,Office Assistant,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0492,42.0,,7.5,32.0,36.0,6.1,49.0,92.1,3.0,1.0,17.7,5.0,IT,Computer Operator,Bachelor's,Contract,Morning,Low,Medium
+EMP0488,,24.0,7.7,39.0,39.0,5.9,73.0,84.1,1.6,1.4,18.1,2.0,Customer Support,Computer Operator,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0050,36.0,13.0,8.3,35.0,50.0,7.9,64.0,91.8,0.7,1.9,16.6,5.0,IT,Office Assistant,Intermediate,Full-Time,Evening,Medium,Low
+EMP0420,42.0,,8.3,39.0,39.0,7.4,76.0,86.5,0.9,1.3,11.4,4.0,Administration,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0081,26.0,0.0,8.1,28.0,62.0,6.6,54.0,93.2,4.2,0.7,3.7,5.0,IT,Computer Operator,Intermediate,Full-Time,Morning,Low,Low
+EMP0206,35.0,10.0,6.8,31.0,29.0,6.3,38.0,90.4,0.2,1.2,10.9,2.0,Data Entry,Computer Operator,Diploma,Contract,Night,Medium,Medium
+EMP0035,28.0,3.0,9.7,26.0,,8.8,48.0,92.5,2.0,2.3,14.2,5.0,HR,Office Assistant,Bachelor's,Full-Time,Morning,Low,High
+EMP0431,23.0,0.0,,26.0,59.0,7.0,74.0,93.7,4.1,0.6,,2.0,IT,Computer Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0264,21.0,1.0,,33.0,61.0,7.8,41.0,97.7,3.1,2.8,8.9,3.0,Administration,Data Entry Operator,Diploma,Full-Time,Morning,Low,Low
+EMP0428,51.0,31.0,9.1,55.0,20.0,7.8,91.0,81.9,2.0,1.1,11.6,3.0,Data Entry,IT Support,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0367,23.0,0.0,9.4,29.0,,8.9,49.0,85.8,2.1,1.9,16.4,1.0,HR,Data Entry Operator,Diploma,Full-Time,Morning,Low,Low
+EMP0092,52.0,24.0,6.7,41.0,42.0,6.3,38.0,100.0,1.5,2.0,0.0,1.0,HR,Customer Support Representative,Intermediate,Full-Time,Evening,Low,Low
+EMP0340,32.0,5.0,7.7,32.0,44.0,6.5,50.0,87.2,4.0,0.7,12.2,5.0,HR,IT Support,Diploma,Full-Time,Morning,Low,High
+EMP0479,43.0,20.0,6.7,34.0,40.0,4.7,65.0,81.4,1.3,1.9,15.2,4.0,HR,Computer Operator,Diploma,Contract,Morning,Low,Low
+EMP0053,23.0,0.0,7.9,20.0,,7.2,48.0,96.6,4.5,0.9,0.7,,Finance,Office Assistant,Diploma,Full-Time,Night,Medium,Low
+EMP0346,35.0,,8.0,39.0,44.0,7.7,78.0,88.0,1.7,1.3,8.1,1.0,Data Entry,Administrative Assistant,Master's,Full-Time,Night,Medium,Low
+EMP0265,54.0,25.0,7.4,45.0,28.0,7.5,70.0,88.6,0.0,2.3,16.5,4.0,IT,IT Support,Master's,Full-Time,Morning,Medium,Medium
+EMP0242,60.0,35.0,7.6,64.0,49.0,6.5,67.0,89.9,0.3,2.7,18.6,4.0,HR,Data Entry Operator,Bachelor's,Part-Time,Morning,Medium,High
+EMP0014,43.0,15.0,9.2,32.0,47.0,8.9,70.0,98.8,1.2,1.9,8.7,4.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0316,22.0,0.0,9.7,29.0,37.0,8.1,37.0,93.0,1.9,0.9,16.0,4.0,Customer Support,Computer Operator,Bachelor's,Contract,Evening,Medium,Low
+EMP0089,27.0,,10.7,25.0,26.0,9.6,61.0,85.6,9.8,1.6,17.4,1.0,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0388,53.0,29.0,6.7,36.0,35.0,6.1,62.0,88.8,3.6,1.5,7.4,3.0,Data Entry,Office Assistant,Diploma,Contract,Evening,Low,Low
+EMP0274,39.0,,8.6,39.0,41.0,8.5,133.0,90.4,0.9,0.6,,5.0,IT,Administrative Assistant,Intermediate,Full-Time,Morning,Low,Medium
+EMP0167,34.0,10.0,7.7,42.0,48.0,6.8,45.0,89.8,3.0,2.2,18.0,4.0,Customer Support,Data Entry Operator,Diploma,Full-Time,Evening,Medium,High
+EMP0329,45.0,21.0,9.5,45.0,38.0,,37.0,88.5,6.0,1.7,30.1,2.0,IT,Data Entry Operator,Master's,Full-Time,Morning,Medium,High
+EMP0498,39.0,16.0,9.1,44.0,47.0,7.5,55.0,80.4,2.0,1.6,2.4,4.0,,IT Support,Bachelor's,Full-Time,Night,Medium,Medium
+EMP0135,34.0,14.0,8.7,37.0,32.0,7.5,49.0,90.2,1.7,2.5,15.6,1.0,Customer Support,Office Assistant,Bachelor's,Full-Time,Evening,Low,Low
+EMP0307,43.0,22.0,8.1,46.0,25.0,7.7,,100.0,2.5,1.2,10.6,2.0,IT,Administrative Assistant,Bachelor's,Part-Time,Morning,Medium,High
+EMP0486,43.0,18.0,8.8,51.0,56.0,7.4,82.0,100.0,3.7,1.4,8.7,5.0,Administration,Data Entry Operator,Diploma,Full-Time,Morning,Medium,High
+EMP0320,22.0,0.0,7.3,31.0,42.0,7.1,67.0,87.4,2.1,1.6,11.6,5.0,IT,Customer Support Representative,Master's,Contract,Morning,Low,Low
+EMP0244,38.0,14.0,8.3,33.0,44.0,6.9,38.0,96.3,2.4,2.0,6.2,1.0,Data Entry,Computer Operator,Master's,Full-Time,Night,Medium,Medium
+EMP0055,,2.0,9.8,27.0,31.0,9.0,69.0,90.9,1.9,1.9,13.6,4.0,IT,Data Entry Operator,Diploma,Full-Time,Night,Low,Low
+EMP0364,27.0,5.0,8.6,29.0,56.0,8.6,52.0,87.8,6.7,1.3,18.6,5.0,IT,Administrative Assistant,Bachelor's,Part-Time,Evening,Low,High
+EMP0051,55.0,35.0,6.0,50.0,50.0,5.6,15.0,95.2,12.4,1.4,11.9,1.0,IT,Office Assistant,Master's,Full-Time,Morning,High,High
+EMP0461,27.0,2.0,7.9,30.0,31.0,7.1,165.0,97.5,8.5,2.9,16.3,5.0,IT,IT Support,Bachelor's,Full-Time,Evening,Medium,Low
+EMP0175,22.0,1.0,5.8,29.0,38.0,4.5,15.0,,5.1,1.1,14.9,5.0,IT,Administrative Assistant,Master's,Full-Time,Night,Low,Medium
+EMP0446,31.0,9.0,9.2,27.0,35.0,8.3,59.0,89.7,0.5,1.0,0.0,5.0,,Computer Operator,Bachelor's,Part-Time,Evening,Medium,Low
+EMP0190,25.0,0.0,6.7,22.0,31.0,5.7,98.0,88.8,1.7,1.6,8.3,3.0,Administration,Office Assistant,,Full-Time,Morning,Low,Low
+EMP0074,45.0,25.0,6.4,45.0,40.0,5.2,29.0,87.7,0.2,2.9,10.6,2.0,HR,Computer Operator,Intermediate,Contract,Morning,Medium,Medium
+EMP0464,29.0,5.0,9.8,41.0,35.0,8.4,42.0,84.3,2.6,2.5,5.1,,Customer Support,Computer Operator,Intermediate,Full-Time,Evening,Medium,Low
+EMP0188,45.0,17.0,8.0,45.0,50.0,7.7,60.0,94.8,0.2,1.8,11.8,4.0,HR,Office Assistant,Master's,Part-Time,Morning,Low,High
+EMP0170,43.0,21.0,6.9,42.0,55.0,6.4,23.0,96.9,12.1,1.1,23.2,4.0,Customer Support,Administrative Assistant,Intermediate,Full-Time,Morning,Medium,High
+EMP0059,45.0,19.0,8.2,46.0,45.0,7.7,36.0,90.3,3.0,2.4,12.3,3.0,Customer Support,IT Support,Master's,Part-Time,Morning,High,High
+EMP0049,,8.0,6.9,41.0,49.0,5.9,60.0,94.9,7.5,1.9,5.2,4.0,IT,Administrative Assistant,Bachelor's,Contract,Morning,Medium,High
+EMP0345,27.0,6.0,8.4,38.0,68.0,6.7,65.0,92.3,0.6,2.8,0.0,3.0,Customer Support,Computer Operator,Master's,Contract,Morning,Low,Medium
+EMP0236,20.0,0.0,8.0,25.0,53.0,6.9,57.0,97.0,1.5,1.1,18.1,4.0,Customer Support,Administrative Assistant,Master's,Full-Time,Morning,Medium,Low
+EMP0253,55.0,27.0,7.2,39.0,20.0,5.8,18.0,84.7,0.5,0.1,3.1,5.0,Finance,IT Support,Bachelor's,Full-Time,Evening,Low,Low
+EMP0022,40.0,16.0,6.8,39.0,43.0,5.9,35.0,83.2,10.5,1.6,1.7,,Data Entry,IT Support,Intermediate,Full-Time,Evening,High,Low
+EMP0314,42.0,20.0,6.8,41.0,23.0,6.0,54.0,96.4,3.0,0.5,16.8,4.0,Data Entry,Computer Operator,Diploma,Contract,Morning,Medium,Medium
+EMP0460,45.0,22.0,7.8,44.0,46.0,6.1,67.0,85.3,21.7,3.6,4.8,3.0,Data Entry,Computer Operator,Master's,Full-Time,Evening,Medium,Medium
+EMP0161,27.0,,8.5,29.0,25.0,7.3,50.0,86.1,2.3,0.3,,4.0,IT,Administrative Assistant,Intermediate,Part-Time,Morning,Low,Medium
+EMP0277,22.0,1.0,9.5,27.0,33.0,8.6,56.0,84.8,0.6,0.9,3.5,3.0,,Computer Operator,Diploma,Full-Time,Morning,Medium,Low
+EMP0444,52.0,30.0,6.6,39.0,66.0,6.1,,99.8,1.5,1.9,10.2,4.0,Finance,Customer Support Representative,Diploma,Full-Time,Evening,Medium,High
+EMP0192,23.0,0.0,9.2,27.0,43.0,8.0,56.0,82.9,14.7,0.5,16.9,5.0,Administration,Office Assistant,Intermediate,Full-Time,Night,Medium,Low
+EMP0386,20.0,0.0,10.0,30.0,45.0,9.7,75.0,92.2,0.1,1.8,17.9,3.0,Data Entry,Data Entry Operator,Bachelor's,Part-Time,Evening,Low,Medium
+EMP0294,52.0,24.0,7.0,36.0,43.0,5.5,61.0,95.9,2.1,1.1,0.8,2.0,Customer Support,Administrative Assistant,Intermediate,Full-Time,Evening,Low,Medium
+EMP0414,40.0,16.0,8.8,35.0,35.0,7.7,48.0,97.5,2.1,1.9,8.6,,HR,Computer Operator,Master's,Full-Time,Evening,Medium,Low
+EMP0344,20.0,0.0,7.5,28.0,37.0,5.9,91.0,91.3,0.7,0.1,17.6,4.0,HR,Computer Operator,Bachelor's,Full-Time,Evening,Low,Medium
+EMP0258,44.0,16.0,8.9,33.0,40.0,7.9,37.0,94.1,0.4,1.5,9.8,4.0,Administration,Computer Operator,Master's,Contract,Evening,Low,High
+EMP0309,50.0,25.0,6.7,40.0,38.0,4.9,15.0,96.8,5.0,1.4,15.2,1.0,Finance,Computer Operator,Master's,Full-Time,Night,Low,Medium
+EMP0150,47.0,23.0,7.7,41.0,41.0,6.1,65.0,96.1,3.6,2.8,20.5,5.0,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Night,Medium,Medium
+EMP0131,49.0,28.0,6.5,40.0,49.0,6.1,43.0,93.2,0.3,3.7,0.0,2.0,,Office Assistant,Intermediate,Full-Time,Morning,Low,Low
+EMP0152,58.0,33.0,7.1,53.0,52.0,5.5,36.0,87.5,4.2,2.0,10.7,,Data Entry,Computer Operator,Diploma,Full-Time,Morning,High,High
+EMP0360,25.0,0.0,7.0,32.0,40.0,5.3,33.0,96.9,4.3,1.1,10.1,2.0,Finance,Computer Operator,Intermediate,Full-Time,Morning,Low,Medium
+EMP0100,31.0,3.0,,32.0,47.0,5.2,61.0,92.2,0.6,1.6,6.9,5.0,Data Entry,Customer Support Representative,Diploma,Full-Time,Night,Low,High
+EMP0373,35.0,12.0,8.2,41.0,51.0,,35.0,,16.8,0.4,0.0,4.0,HR,Office Assistant,Bachelor's,Full-Time,Night,High,Medium
+EMP0088,,14.0,8.6,35.0,40.0,8.0,67.0,92.3,0.3,1.7,15.5,3.0,HR,Office Assistant,Bachelor's,Full-Time,Morning,Medium,Medium
+EMP0459,36.0,16.0,9.0,38.0,59.0,8.4,41.0,95.8,1.8,0.9,4.2,3.0,Administration,Data Entry Operator,Intermediate,Full-Time,Morning,Low,High
+EMP0331,,34.0,5.6,54.0,46.0,5.8,50.0,,0.6,1.6,9.8,1.0,Data Entry,Administrative Assistant,Bachelor's,Contract,Night,Medium,Medium
+EMP0215,39.0,10.0,8.7,26.0,37.0,8.0,73.0,92.4,1.0,2.1,11.8,5.0,Administration,Administrative Assistant,Diploma,Contract,Morning,Low,Low
+EMP0467,60.0,35.0,7.2,44.0,47.0,7.1,70.0,97.2,2.3,2.0,12.4,5.0,Data Entry,Computer Operator,Bachelor's,Full-Time,Evening,Medium,High
+EMP0122,28.0,6.0,7.6,39.0,53.0,5.4,45.0,93.2,1.6,2.8,7.7,4.0,HR,Computer Operator,Intermediate,Full-Time,Evening,Low,Medium
+EMP0105,56.0,32.0,7.1,49.0,37.0,5.0,34.0,87.1,4.2,1.4,4.7,1.0,Data Entry,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,Low
+EMP0021,21.0,0.0,9.5,32.0,43.0,7.8,63.0,91.7,2.3,1.1,11.9,2.0,IT,Office Assistant,Bachelor's,Contract,Morning,Low,Low
+EMP0189,51.0,31.0,8.6,42.0,33.0,8.2,66.0,83.9,3.2,2.4,14.7,,Finance,Data Entry Operator,Master's,Full-Time,Morning,Medium,Low
+EMP0072,37.0,15.0,8.5,41.0,61.0,7.6,38.0,98.1,1.0,3.2,12.9,2.0,IT,Office Assistant,Master's,Full-Time,Night,Medium,High
+EMP0107,59.0,30.0,9.8,47.0,38.0,8.8,45.0,86.6,5.0,2.1,3.3,3.0,Customer Support,Administrative Assistant,Bachelor's,Full-Time,Evening,Medium,Medium
+EMP0271,52.0,29.0,7.3,49.0,54.0,6.6,48.0,86.5,3.8,1.4,16.9,1.0,Customer Support,Data Entry Operator,Bachelor's,Full-Time,Morning,Medium,High
+EMP0349,42.0,17.0,7.5,35.0,,7.3,80.0,92.7,2.2,1.6,20.9,3.0,IT,Office Assistant,Diploma,Contract,Morning,Low,Medium
+EMP0436,47.0,23.0,9.0,47.0,58.0,8.0,55.0,80.7,9.6,0.3,7.0,2.0,,Administrative Assistant,Diploma,Full-Time,Morning,High,Medium
+EMP0103,42.0,17.0,9.5,39.0,43.0,7.7,,98.3,7.4,1.8,0.0,3.0,Administration,Data Entry Operator,Bachelor's,Part-Time,Morning,High,Low
